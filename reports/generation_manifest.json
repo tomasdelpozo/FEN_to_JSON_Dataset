@@ -1,0 +1,61 @@
+{
+  "status": "GENERATION_COMPLETE",
+  "validation_report": "reports/validation_summary.json",
+  "config": {
+    "random_seed": 42,
+    "total_examples": 100000,
+    "train_size": 80000,
+    "validation_size": 10000,
+    "test_size": 10000,
+    "chess_variant": "standard",
+    "source": "Lichess Open Database",
+    "source_url": "https://database.lichess.org/standard/lichess_db_standard_rated_2013-01.pgn.zst",
+    "source_sha256": "aa40b3671fa3cf1072eb182892cd90b0e1e003a4a5943492f64b77e7f3fd1635",
+    "archive_month": "2013-01",
+    "archive_games": 121332,
+    "license": "CC0-1.0",
+    "fen_format": "standard",
+    "json_schema_version": "1.0",
+    "max_positions_per_game": 8,
+    "minimum_ply_gap": 4
+  },
+  "source_sha256": "aa40b3671fa3cf1072eb182892cd90b0e1e003a4a5943492f64b77e7f3fd1635",
+  "config_sha256": "acf66db97de4c4791499b3d154fce6363fc61a5572b0fc0eb0b81b761ad853ef",
+  "source_games_processed": 14703,
+  "source_games_eligible_replayed": 14646,
+  "source_games_selected": 14412,
+  "skip_reasons": {
+    "nonhuman_or_unknown": 29,
+    "partition_already_full": 28
+  },
+  "invalid_games_skipped": 0,
+  "duplicate_positions_rejected": 9701,
+  "examples_per_split": {
+    "train": 80000,
+    "validation": 10000,
+    "test": 10000
+  },
+  "selected_game_utc_date_range": [
+    "2012.12.31",
+    "2013.01.04"
+  ],
+  "seconds": 49.705,
+  "python": "3.12.10",
+  "chess": "1.11.2",
+  "files_sha256": {
+    "train": "0611866af713cdd24b78f0ddf3278c8866104fb9701b22a03517e9c979138592",
+    "validation": "212aca1046cfd8a24f5696644b956f5773c6e2f587e601b12651900872141121",
+    "test": "614821be75a9d973aa1fbbf97868dfbc3814c19a22ce80e239cb098b48507fca"
+  },
+  "provenance_sha256": "32177c1a667468eb4456b21e2d24b3d1ccebaa318360c1c18a97188428877075",
+  "code_sha256": {
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "common.py": "0bca7d535ed6bbc83250e8ed2d71a4b633b694e10c4fae778b5faa78bc4ec86b",
+    "download_games.py": "8ba34d294a6b911b873472eeda22429f406a68de18b174bbdf7013758840e128",
+    "fen_to_json.py": "4247dc8795c9f8cecc490c8bc4dccf164e6c9ec863fce6c626b8709349cc9656",
+    "generate_dataset.py": "3d6c4ce7b6b9ec51ee22b1d978d67aec715c2d1fba0479b206408f0cc44077af",
+    "generate_statistics.py": "fb92ec204ece67082eec89c00e23e982a5cc75e4f4cecd399787d34bb371ceb5",
+    "run_pipeline.py": "221b3edc76ab56b25143f444d5538f390c694de3d5bad0c0c9bed35cefaa6f9e",
+    "validate_dataset.py": "903048583cd33622547edac01df1a6857bded4b1c7eb5e54d3c9945c11af925e"
+  }
+}

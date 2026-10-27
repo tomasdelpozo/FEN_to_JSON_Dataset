@@ -1,0 +1,2 @@
+# Preserve exact file bytes so audited SHA-256 checks survive clone on Windows.
+* -text

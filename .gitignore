@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.pytest_tmp/
+data/raw/*
+!data/raw/.gitkeep
+!data/raw/source_metadata.json
+*.part
+*.tmp

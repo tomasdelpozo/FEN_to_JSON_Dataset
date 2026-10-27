@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "first_run_sha256": {
+    "data\\processed\\train.jsonl": "0611866af713cdd24b78f0ddf3278c8866104fb9701b22a03517e9c979138592",
+    "data\\processed\\validation.jsonl": "212aca1046cfd8a24f5696644b956f5773c6e2f587e601b12651900872141121",
+    "data\\processed\\test.jsonl": "614821be75a9d973aa1fbbf97868dfbc3814c19a22ce80e239cb098b48507fca",
+    "reports\\provenance.jsonl": "32177c1a667468eb4456b21e2d24b3d1ccebaa318360c1c18a97188428877075"
+  },
+  "second_run_sha256": {
+    "data\\processed\\train.jsonl": "0611866af713cdd24b78f0ddf3278c8866104fb9701b22a03517e9c979138592",
+    "data\\processed\\validation.jsonl": "212aca1046cfd8a24f5696644b956f5773c6e2f587e601b12651900872141121",
+    "data\\processed\\test.jsonl": "614821be75a9d973aa1fbbf97868dfbc3814c19a22ce80e239cb098b48507fca",
+    "reports\\provenance.jsonl": "32177c1a667468eb4456b21e2d24b3d1ccebaa318360c1c18a97188428877075"
+  },
+  "scope": "Two independent full generation executions; exact bytes of all three JSONL files and the provenance sidecar. Timing fields in the generation manifest are intentionally excluded."
+}

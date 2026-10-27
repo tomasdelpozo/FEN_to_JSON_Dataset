@@ -1,0 +1,18 @@
+{
+  "random_seed": 42,
+  "total_examples": 100000,
+  "train_size": 80000,
+  "validation_size": 10000,
+  "test_size": 10000,
+  "chess_variant": "standard",
+  "source": "Lichess Open Database",
+  "source_url": "https://database.lichess.org/standard/lichess_db_standard_rated_2013-01.pgn.zst",
+  "source_sha256": "aa40b3671fa3cf1072eb182892cd90b0e1e003a4a5943492f64b77e7f3fd1635",
+  "archive_month": "2013-01",
+  "archive_games": 121332,
+  "license": "CC0-1.0",
+  "fen_format": "standard",
+  "json_schema_version": "1.0",
+  "max_positions_per_game": 8,
+  "minimum_ply_gap": 4
+}
