@@ -1,0 +1,5 @@
+import datetime,hashlib,json
+from pathlib import Path
+root=Path.home()/'nemotron-fen-study-20261112';p=root/'study';files=['core.py','prepare.py','replan.py','runner.py','gate.py','report.py','test_core.py','run_study.sh']
+meta={'created_utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'code_sha256':{name:hashlib.sha256((root/name).read_bytes()).hexdigest() for name in files},'changes':['Initial 112-run pilot stopped after two completed responses per user instruction.','Replanned to three validation positions, 32 conditions, two repeats (192); reused both compatible completed responses.','Recognized Nemotron thought channel markers using observed response; retained original raw response and re-evaluated.','First 16 stratified operational checks gate automatic continuation.','Resume-safe exclusive lock and persisted results; private server stops when another user starts GPU computation.'],'note':'No changes made to chat, prior benchmarks, original dataset or test split.'}
+(p/'code_manifest.json').write_text(json.dumps(meta,indent=2),encoding='utf8');print('Code manifest recorded')

@@ -1,0 +1,6 @@
+case,validation_id,completed_attempts,stop,outcomes,initial_json_valid,initial_schema_valid,initial_validator_pass,initial_board_match,initial_exact_match,initial_piece_precision,initial_piece_recall,initial_piece_f1,initial_square_accuracy,final_json_valid,final_schema_valid,final_validator_pass,final_board_match,final_exact_match,final_piece_precision,final_piece_recall,final_piece_f1,final_square_accuracy
+PILOT_001,validation:807,2,retry_limit,no_improvement,False,False,False,False,False,,,,,False,False,False,False,False,,,,
+PILOT_002,validation:8506,0,validated,remained_correct,True,True,True,True,True,1.0,1.0,1.0,1.0,True,True,True,True,True,1.0,1.0,1.0,1.0
+PILOT_003,validation:7586,0,validated,valid_but_incorrect,True,True,True,False,False,0.2,0.23529411764705882,0.21621621621621623,0.578125,True,True,True,False,False,0.2,0.23529411764705882,0.21621621621621623,0.578125
+PILOT_004,validation:4971,0,validated,valid_but_incorrect,True,True,True,False,False,0.5769230769230769,0.6,0.5882352941176471,0.765625,True,True,True,False,False,0.5769230769230769,0.6,0.5882352941176471,0.765625
+PILOT_005,validation:4947,2,retry_limit,"no_improvement,degraded_json,lost_board_evaluability",True,True,False,False,False,0.696969696969697,0.7931034482758621,0.7419354838709677,0.765625,False,False,False,False,False,,,,

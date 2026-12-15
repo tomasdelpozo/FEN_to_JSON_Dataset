@@ -1,0 +1,512 @@
+{
+  "status": "preliminary_live_pilot",
+  "case_count": 5,
+  "dataset": "five archived Nemotron zero-shot validation cases, ordered by PILOT ID",
+  "counts": {
+    "new_calls": 4,
+    "reserved_calls": 4,
+    "unknown_cases": 0,
+    "wall_display": "4m 43s continuation",
+    "initial_validator": 3,
+    "final_validator": 3,
+    "initial_exact": 1,
+    "final_exact": 1
+  },
+  "initial_setup_seconds": 818.4689819421619,
+  "continuation_seconds": 283.2130065597594,
+  "total_execution_seconds": 1101.6819885019213,
+  "generation_roundtrip_seconds_sum": 123.0415903981775,
+  "response_log": [
+    {
+      "case": "PILOT_001",
+      "attempt": 1,
+      "roundtrip_seconds": 31.49624159000814,
+      "finish": "stop",
+      "usage": {
+        "completion_tokens": 1855,
+        "prompt_tokens": 523,
+        "total_tokens": 2378,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "metrics": {
+        "json_valid": true,
+        "validator_pass": false,
+        "errors": [
+          "A side has at most eight pawns."
+        ],
+        "schema_valid": true,
+        "exact_match": false,
+        "board_match": false,
+        "piece_square_errors": 20,
+        "incorrect_fields": [
+          "board"
+        ],
+        "piece_precision": 0.5666666666666667,
+        "piece_recall": 0.6296296296296297,
+        "piece_f1": 0.5964912280701754,
+        "square_accuracy": 0.6875
+      }
+    },
+    {
+      "case": "PILOT_001",
+      "attempt": 2,
+      "roundtrip_seconds": 33.69858708791435,
+      "finish": "length",
+      "usage": {
+        "completion_tokens": 2048,
+        "prompt_tokens": 558,
+        "total_tokens": 2606,
+        "prompt_tokens_details": {
+          "cached_tokens": 7
+        }
+      },
+      "metrics": {
+        "json_valid": false,
+        "validator_pass": false,
+        "errors": [
+          "Return one valid JSON object with no fences or surrounding text."
+        ],
+        "schema_valid": false,
+        "exact_match": false,
+        "board_match": false,
+        "piece_square_errors": null,
+        "incorrect_fields": [
+          "board",
+          "turn",
+          "castling",
+          "en_passant",
+          "halfmove_clock",
+          "fullmove_number"
+        ],
+        "piece_precision": null,
+        "piece_recall": null,
+        "piece_f1": null,
+        "square_accuracy": null
+      }
+    },
+    {
+      "case": "PILOT_005",
+      "attempt": 1,
+      "roundtrip_seconds": 25.247816517949104,
+      "finish": "stop",
+      "usage": {
+        "completion_tokens": 1594,
+        "prompt_tokens": 591,
+        "total_tokens": 2185,
+        "prompt_tokens_details": {
+          "cached_tokens": 41
+        }
+      },
+      "metrics": {
+        "json_valid": true,
+        "validator_pass": false,
+        "errors": [
+          "A side has at most eight pawns."
+        ],
+        "schema_valid": true,
+        "exact_match": false,
+        "board_match": false,
+        "piece_square_errors": 14,
+        "incorrect_fields": [
+          "board"
+        ],
+        "piece_precision": 0.71875,
+        "piece_recall": 0.7931034482758621,
+        "piece_f1": 0.7540983606557377,
+        "square_accuracy": 0.78125
+      }
+    },
+    {
+      "case": "PILOT_005",
+      "attempt": 2,
+      "roundtrip_seconds": 32.59894520230591,
+      "finish": "length",
+      "usage": {
+        "completion_tokens": 2048,
+        "prompt_tokens": 568,
+        "total_tokens": 2616,
+        "prompt_tokens_details": {
+          "cached_tokens": 74
+        }
+      },
+      "metrics": {
+        "json_valid": false,
+        "validator_pass": false,
+        "errors": [
+          "Return one valid JSON object with no fences or surrounding text."
+        ],
+        "schema_valid": false,
+        "exact_match": false,
+        "board_match": false,
+        "piece_square_errors": null,
+        "incorrect_fields": [
+          "board",
+          "turn",
+          "castling",
+          "en_passant",
+          "halfmove_clock",
+          "fullmove_number"
+        ],
+        "piece_precision": null,
+        "piece_recall": null,
+        "piece_f1": null,
+        "square_accuracy": null
+      }
+    }
+  ],
+  "metrics": {
+    "initial": {
+      "json_valid": {
+        "n": 5,
+        "mean": 0.8,
+        "successes": 4
+      },
+      "schema_valid": {
+        "n": 5,
+        "mean": 0.8,
+        "successes": 4
+      },
+      "validator_pass": {
+        "n": 5,
+        "mean": 0.6,
+        "successes": 3
+      },
+      "board_match": {
+        "n": 5,
+        "mean": 0.2,
+        "successes": 1
+      },
+      "exact_match": {
+        "n": 5,
+        "mean": 0.2,
+        "successes": 1
+      },
+      "piece_precision": {
+        "n": 4,
+        "mean": 0.6184731934731935,
+        "successes": null
+      },
+      "piece_recall": {
+        "n": 4,
+        "mean": 0.6570993914807303,
+        "successes": null
+      },
+      "piece_f1": {
+        "n": 4,
+        "mean": 0.6365967485512077,
+        "successes": null
+      },
+      "square_accuracy": {
+        "n": 4,
+        "mean": 0.77734375,
+        "successes": null
+      }
+    },
+    "final": {
+      "json_valid": {
+        "n": 5,
+        "mean": 0.6,
+        "successes": 3
+      },
+      "schema_valid": {
+        "n": 5,
+        "mean": 0.6,
+        "successes": 3
+      },
+      "validator_pass": {
+        "n": 5,
+        "mean": 0.6,
+        "successes": 3
+      },
+      "board_match": {
+        "n": 5,
+        "mean": 0.2,
+        "successes": 1
+      },
+      "exact_match": {
+        "n": 5,
+        "mean": 0.2,
+        "successes": 1
+      },
+      "piece_precision": {
+        "n": 3,
+        "mean": 0.5923076923076923,
+        "successes": null
+      },
+      "piece_recall": {
+        "n": 3,
+        "mean": 0.611764705882353,
+        "successes": null
+      },
+      "piece_f1": {
+        "n": 3,
+        "mean": 0.6014838367779545,
+        "successes": null
+      },
+      "square_accuracy": {
+        "n": 3,
+        "mean": 0.78125,
+        "successes": null
+      }
+    }
+  },
+  "common_case_deltas": {
+    "piece_precision": {
+      "n": 3,
+      "mean_paired_delta": 0.0
+    },
+    "piece_recall": {
+      "n": 3,
+      "mean_paired_delta": 0.0
+    },
+    "piece_f1": {
+      "n": 3,
+      "mean_paired_delta": 0.0
+    },
+    "square_accuracy": {
+      "n": 3,
+      "mean_paired_delta": 0.0
+    }
+  },
+  "cases": [
+    {
+      "case": "PILOT_001",
+      "validation_id": "validation:807",
+      "fen": "r4rk1/ppp2ppp/2np2q1/4p1n1/6BP/1P1P1P2/P1P2Q2/RN2K1NR b KQ h3 0 16",
+      "completed_attempts": 2,
+      "stop": "retry_limit",
+      "outcomes": [
+        "no_improvement"
+      ],
+      "initial": {
+        "json_valid": false,
+        "validator_pass": false,
+        "errors": [
+          "Return one valid JSON object with no fences or surrounding text."
+        ],
+        "schema_valid": false,
+        "exact_match": false,
+        "board_match": false,
+        "piece_square_errors": null,
+        "incorrect_fields": [
+          "board",
+          "turn",
+          "castling",
+          "en_passant",
+          "halfmove_clock",
+          "fullmove_number"
+        ],
+        "piece_precision": null,
+        "piece_recall": null,
+        "piece_f1": null,
+        "square_accuracy": null
+      },
+      "final": {
+        "json_valid": false,
+        "validator_pass": false,
+        "errors": [
+          "Return one valid JSON object with no fences or surrounding text."
+        ],
+        "schema_valid": false,
+        "exact_match": false,
+        "board_match": false,
+        "piece_square_errors": null,
+        "incorrect_fields": [
+          "board",
+          "turn",
+          "castling",
+          "en_passant",
+          "halfmove_clock",
+          "fullmove_number"
+        ],
+        "piece_precision": null,
+        "piece_recall": null,
+        "piece_f1": null,
+        "square_accuracy": null
+      }
+    },
+    {
+      "case": "PILOT_002",
+      "validation_id": "validation:8506",
+      "fen": "2r5/8/k7/3K4/8/8/8/1R6 w - - 16 62",
+      "completed_attempts": 0,
+      "stop": "validated",
+      "outcomes": [
+        "remained_correct"
+      ],
+      "initial": {
+        "json_valid": true,
+        "validator_pass": true,
+        "errors": [],
+        "schema_valid": true,
+        "exact_match": true,
+        "board_match": true,
+        "piece_square_errors": 0,
+        "incorrect_fields": [],
+        "piece_precision": 1.0,
+        "piece_recall": 1.0,
+        "piece_f1": 1.0,
+        "square_accuracy": 1.0
+      },
+      "final": {
+        "json_valid": true,
+        "validator_pass": true,
+        "errors": [],
+        "schema_valid": true,
+        "exact_match": true,
+        "board_match": true,
+        "piece_square_errors": 0,
+        "incorrect_fields": [],
+        "piece_precision": 1.0,
+        "piece_recall": 1.0,
+        "piece_f1": 1.0,
+        "square_accuracy": 1.0
+      }
+    },
+    {
+      "case": "PILOT_003",
+      "validation_id": "validation:7586",
+      "fen": "2b2r1k/p5p1/2q3B1/1p1pR3/3P4/2P3QP/5PP1/6K1 b - - 1 31",
+      "completed_attempts": 0,
+      "stop": "validated",
+      "outcomes": [
+        "valid_but_incorrect"
+      ],
+      "initial": {
+        "json_valid": true,
+        "validator_pass": true,
+        "errors": [],
+        "schema_valid": true,
+        "exact_match": false,
+        "board_match": false,
+        "piece_square_errors": 27,
+        "incorrect_fields": [
+          "board"
+        ],
+        "piece_precision": 0.2,
+        "piece_recall": 0.23529411764705882,
+        "piece_f1": 0.21621621621621623,
+        "square_accuracy": 0.578125
+      },
+      "final": {
+        "json_valid": true,
+        "validator_pass": true,
+        "errors": [],
+        "schema_valid": true,
+        "exact_match": false,
+        "board_match": false,
+        "piece_square_errors": 27,
+        "incorrect_fields": [
+          "board"
+        ],
+        "piece_precision": 0.2,
+        "piece_recall": 0.23529411764705882,
+        "piece_f1": 0.21621621621621623,
+        "square_accuracy": 0.578125
+      }
+    },
+    {
+      "case": "PILOT_004",
+      "validation_id": "validation:4971",
+      "fen": "3r1r2/p3qpk1/1pppb1pn/3P4/4P3/P1N2R1P/1PP2QPN/5RK1 b - - 0 25",
+      "completed_attempts": 0,
+      "stop": "validated",
+      "outcomes": [
+        "valid_but_incorrect"
+      ],
+      "initial": {
+        "json_valid": true,
+        "validator_pass": true,
+        "errors": [],
+        "schema_valid": true,
+        "exact_match": false,
+        "board_match": false,
+        "piece_square_errors": 15,
+        "incorrect_fields": [
+          "board"
+        ],
+        "piece_precision": 0.5769230769230769,
+        "piece_recall": 0.6,
+        "piece_f1": 0.5882352941176471,
+        "square_accuracy": 0.765625
+      },
+      "final": {
+        "json_valid": true,
+        "validator_pass": true,
+        "errors": [],
+        "schema_valid": true,
+        "exact_match": false,
+        "board_match": false,
+        "piece_square_errors": 15,
+        "incorrect_fields": [
+          "board"
+        ],
+        "piece_precision": 0.5769230769230769,
+        "piece_recall": 0.6,
+        "piece_f1": 0.5882352941176471,
+        "square_accuracy": 0.765625
+      }
+    },
+    {
+      "case": "PILOT_005",
+      "validation_id": "validation:4947",
+      "fen": "r1bqkb1r/pp3ppp/2B2n2/3pp3/8/3P1N2/PPP2PPP/RNBQK2R b KQkq - 0 7",
+      "completed_attempts": 2,
+      "stop": "retry_limit",
+      "outcomes": [
+        "no_improvement",
+        "degraded_json",
+        "lost_board_evaluability"
+      ],
+      "initial": {
+        "json_valid": true,
+        "validator_pass": false,
+        "errors": [
+          "A standard board has at most 32 pieces.",
+          "A side has at most eight pawns."
+        ],
+        "schema_valid": true,
+        "exact_match": false,
+        "board_match": false,
+        "piece_square_errors": 15,
+        "incorrect_fields": [
+          "board"
+        ],
+        "piece_precision": 0.696969696969697,
+        "piece_recall": 0.7931034482758621,
+        "piece_f1": 0.7419354838709677,
+        "square_accuracy": 0.765625
+      },
+      "final": {
+        "json_valid": false,
+        "validator_pass": false,
+        "errors": [
+          "Return one valid JSON object with no fences or surrounding text."
+        ],
+        "schema_valid": false,
+        "exact_match": false,
+        "board_match": false,
+        "piece_square_errors": null,
+        "incorrect_fields": [
+          "board",
+          "turn",
+          "castling",
+          "en_passant",
+          "halfmove_clock",
+          "fullmove_number"
+        ],
+        "piece_precision": null,
+        "piece_recall": null,
+        "piece_f1": null,
+        "square_accuracy": null
+      }
+    }
+  ],
+  "trace_sha256": {
+    "live_trace.jsonl": "ad6975a480ee8a9869289e0289e205efe4659c3557272a4529abf876b903d670",
+    "live_continuation_trace.jsonl": "0d80ac929bd989da371fcb2a9481c2cfcc4603851c1ac969a7e4444bf7fb345d"
+  },
+  "unknown_case_ids": []
+}

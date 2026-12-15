@@ -1,0 +1,5 @@
+case,attempt,finish,roundtrip_seconds,json_valid,schema_valid,validator_pass,board_match,exact_match,piece_precision,piece_recall,piece_f1,square_accuracy,piece_square_errors
+PILOT_001,1,stop,31.49624159000814,True,True,False,False,False,0.5666666666666667,0.6296296296296297,0.5964912280701754,0.6875,20
+PILOT_001,2,length,33.69858708791435,False,False,False,False,False,,,,,
+PILOT_005,1,stop,25.247816517949104,True,True,False,False,False,0.71875,0.7931034482758621,0.7540983606557377,0.78125,14
+PILOT_005,2,length,32.59894520230591,False,False,False,False,False,,,,,

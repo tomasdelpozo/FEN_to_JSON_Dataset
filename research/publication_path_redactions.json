@@ -1,0 +1,22 @@
+{
+  "fen_json_rag_25_pilot/audit_reproducibility/online_evaluation.json": {
+    "original_sha256": "46f05563ba80f1281dcbd115bc8400fee5bd214463d2d62a5d80dde90be6ebfb",
+    "public_sha256": "a26fab6b80ea8a468373727e779d715cffb3c741341a2eb3655ad7b29928df54"
+  },
+  "fen_json_rag_25_pilot/online_submissions/online_evaluation.json": {
+    "original_sha256": "46f05563ba80f1281dcbd115bc8400fee5bd214463d2d62a5d80dde90be6ebfb",
+    "public_sha256": "a26fab6b80ea8a468373727e779d715cffb3c741341a2eb3655ad7b29928df54"
+  },
+  "fen_json_rag_experiment/benchmark_metadata.json": {
+    "original_sha256": "046734a6bfabe154c2870e03d1abaff53e4a3cf234952203f96ea663cc43e1f8",
+    "public_sha256": "830e0886471349b5518fb5981dc310c7c72ea7a03581aca58fc064df1a42ec99"
+  },
+  "historical_results/cribado_15/resultados_finales.json": {
+    "original_sha256": "e2120f9e94e66e6f9429a22bf9f1230fa34153c095b28839117fdb817198cc1e",
+    "public_sha256": "1648cd67c62dd0cf50b59dd1fd3cc86a274168845bb8c0ae6e97bc23d02747f0"
+  },
+  "phoenix/screening_followups/gemma4-e4b-p1-probe-fp32.json": {
+    "original_sha256": "8ab0a239a8d2e5b7bd7887bd4e1d37ec6c0c65bf008a83c3013641bcff802818",
+    "public_sha256": "88fc24e92c47252df0b59128820927a72131cd6b7be9922225a0b54aebf20ea1"
+  }
+}

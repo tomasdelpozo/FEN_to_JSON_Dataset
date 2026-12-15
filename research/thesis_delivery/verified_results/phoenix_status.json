@@ -1,0 +1,17 @@
+{
+  "observed_date": "2026-12-08",
+  "evidence": "Read-only SSH inspection of the original project status.json and results.sqlite3 on Phoenix",
+  "historical_status_timestamp_utc": "2026-11-20T11:27:56.056366+00:00",
+  "original_rag_20": {
+    "state": "STOPPED_BY_USER", "planned": 160, "completed": 22, "reserved_outcome_unknown": 1, "pending": 137,
+    "completed_by_condition": {"qwen_zero": 20, "qwen_fixed2": 1, "nemotron_zero": 1},
+    "reserved_id": "Qwen2.5 1.5B|fixed2|FEN_002"
+  },
+  "later_validation_pilot": {"completed": 45, "different_split": true},
+  "combined_historical_reservations_including_completed": 68,
+  "hardware": {
+    "gpu": "NVIDIA TITAN Xp", "vram_mib": 12288, "driver": "570.144",
+    "cpu": "Intel Core i7-4930K CPU @ 3.40GHz", "logical_cpus": 12, "ram_gib_approximate": 62,
+    "kernel": "Linux 6.8.0-124-generic"
+  }
+}

@@ -1,0 +1,323 @@
+{
+  "design_version": "2.0",
+  "created_utc": "2026-11-12T08:35:28.454625+00:00",
+  "seed": 20261112,
+  "phase": "exploratory_validation",
+  "dataset_commit": "c081d20ca63ccab71a81d97e888d090d0cd5b517",
+  "dataset_sha256": {
+    "train": "0611866af713cdd24b78f0ddf3278c8866104fb9701b22a03517e9c979138592",
+    "validation": "212aca1046cfd8a24f5696644b956f5773c6e2f587e601b12651900872141121"
+  },
+  "reference_validation": {
+    "train": 80000,
+    "validation": 10000,
+    "method": "independent FEN parser matched all dataset JSON targets"
+  },
+  "model": {
+    "repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB",
+    "revision": "1db54d5b12533ff1bcaa8e42cf4c667988a1f1be",
+    "filename": "Nemotron-3.5-Bolt-E4B-Q4_K_M.gguf",
+    "file_sha256": "c8af2b8aea10a690a1d9491db744a9446660173cb38fc489612b556615a69612",
+    "quant": "Q4_K_M",
+    "backend": "llama-server",
+    "server_version": "version: 0.9.0-dev (build 1, commit 240d68f)\nbuilt with GNU 11.4.0 for Linux x86_64"
+  },
+  "context": 8192,
+  "max_output_tokens": 4096,
+  "sampling": {
+    "top_k": 40,
+    "top_p": 0.95,
+    "min_p": 0.05,
+    "repeat_penalty": 1.1,
+    "repeat_last_n": 64,
+    "cache_prompt": false
+  },
+  "positions": [
+    {
+      "id": "validation:9955",
+      "fen": "4q1KQ/8/6k1/8/8/8/8/8 w - - 1 65",
+      "reference": {
+        "board": {
+          "e8": "q",
+          "g8": "K",
+          "h8": "Q",
+          "g6": "k"
+        },
+        "turn": "w",
+        "castling": "-",
+        "en_passant": "-",
+        "halfmove_clock": 1,
+        "fullmove_number": 65
+      },
+      "pieces": 4,
+      "difficulty": "simple"
+    },
+    {
+      "id": "validation:1398",
+      "fen": "6B1/p7/1pp3p1/7p/8/4N3/PKP2P1k/8 w - h6 0 33",
+      "reference": {
+        "board": {
+          "g8": "B",
+          "a7": "p",
+          "b6": "p",
+          "c6": "p",
+          "g6": "p",
+          "h5": "p",
+          "e3": "N",
+          "a2": "P",
+          "b2": "K",
+          "c2": "P",
+          "f2": "P",
+          "h2": "k"
+        },
+        "turn": "w",
+        "castling": "-",
+        "en_passant": "h6",
+        "halfmove_clock": 0,
+        "fullmove_number": 33
+      },
+      "pieces": 12,
+      "difficulty": "medium"
+    },
+    {
+      "id": "validation:8800",
+      "fen": "r2qkbnr/ppp2p1p/3p2p1/4n2Q/2B1P3/2N4P/PPPP1PP1/R1B1K2R w KQkq - 0 8",
+      "reference": {
+        "board": {
+          "a8": "r",
+          "d8": "q",
+          "e8": "k",
+          "f8": "b",
+          "g8": "n",
+          "h8": "r",
+          "a7": "p",
+          "b7": "p",
+          "c7": "p",
+          "f7": "p",
+          "h7": "p",
+          "d6": "p",
+          "g6": "p",
+          "e5": "n",
+          "h5": "Q",
+          "c4": "B",
+          "e4": "P",
+          "c3": "N",
+          "h3": "P",
+          "a2": "P",
+          "b2": "P",
+          "c2": "P",
+          "d2": "P",
+          "f2": "P",
+          "g2": "P",
+          "a1": "R",
+          "c1": "B",
+          "e1": "K",
+          "h1": "R"
+        },
+        "turn": "w",
+        "castling": "KQkq",
+        "en_passant": "-",
+        "halfmove_clock": 0,
+        "fullmove_number": 8
+      },
+      "pieces": 29,
+      "difficulty": "complex"
+    }
+  ],
+  "examples": [
+    {
+      "id": "train:23947",
+      "fen": "8/8/5R2/P4p2/3KpP2/8/3k4/8 w - - 0 50",
+      "reference": {
+        "board": {
+          "f6": "R",
+          "a5": "P",
+          "f5": "p",
+          "d4": "K",
+          "e4": "p",
+          "f4": "P",
+          "d2": "k"
+        },
+        "turn": "w",
+        "castling": "-",
+        "en_passant": "-",
+        "halfmove_clock": 0,
+        "fullmove_number": 50
+      },
+      "pieces": 7,
+      "difficulty": "simple"
+    },
+    {
+      "id": "train:62008",
+      "fen": "5r2/8/p1p2r2/1p4kp/3KBp2/PR6/1PP2P2/8 w - b6 0 39",
+      "reference": {
+        "board": {
+          "f8": "r",
+          "a6": "p",
+          "c6": "p",
+          "f6": "r",
+          "b5": "p",
+          "g5": "k",
+          "h5": "p",
+          "d4": "K",
+          "e4": "B",
+          "f4": "p",
+          "a3": "P",
+          "b3": "R",
+          "b2": "P",
+          "c2": "P",
+          "f2": "P"
+        },
+        "turn": "w",
+        "castling": "-",
+        "en_passant": "b6",
+        "halfmove_clock": 0,
+        "fullmove_number": 39
+      },
+      "pieces": 15,
+      "difficulty": "medium"
+    },
+    {
+      "id": "train:15637",
+      "fen": "r1bqk2r/pp3ppp/2n1pn2/2bp4/2P2B2/P1N4P/1P2PPP1/R2QKBNR b KQkq - 4 8",
+      "reference": {
+        "board": {
+          "a8": "r",
+          "c8": "b",
+          "d8": "q",
+          "e8": "k",
+          "h8": "r",
+          "a7": "p",
+          "b7": "p",
+          "f7": "p",
+          "g7": "p",
+          "h7": "p",
+          "c6": "n",
+          "e6": "p",
+          "f6": "n",
+          "c5": "b",
+          "d5": "p",
+          "c4": "P",
+          "f4": "B",
+          "a3": "P",
+          "c3": "N",
+          "h3": "P",
+          "b2": "P",
+          "e2": "P",
+          "f2": "P",
+          "g2": "P",
+          "a1": "R",
+          "d1": "Q",
+          "e1": "K",
+          "f1": "B",
+          "g1": "N",
+          "h1": "R"
+        },
+        "turn": "b",
+        "castling": "KQkq",
+        "en_passant": "-",
+        "halfmove_clock": 4,
+        "fullmove_number": 8
+      },
+      "pieces": 30,
+      "difficulty": "complex"
+    },
+    {
+      "id": "train:33363",
+      "fen": "4r2k/5pp1/7p/4P3/8/PQ5P/1Pr2PP1/R3R1K1 b - - 3 24",
+      "reference": {
+        "board": {
+          "e8": "r",
+          "h8": "k",
+          "f7": "p",
+          "g7": "p",
+          "h6": "p",
+          "e5": "P",
+          "a3": "P",
+          "b3": "Q",
+          "h3": "P",
+          "b2": "P",
+          "c2": "r",
+          "f2": "P",
+          "g2": "P",
+          "a1": "R",
+          "e1": "R",
+          "g1": "K"
+        },
+        "turn": "b",
+        "castling": "-",
+        "en_passant": "-",
+        "halfmove_clock": 3,
+        "fullmove_number": 24
+      },
+      "pieces": 16,
+      "difficulty": "medium"
+    },
+    {
+      "id": "train:40283",
+      "fen": "r1b2rk1/p3b1pp/1p2p3/n2q1p2/3P1B2/P2BPN2/2Q2PPP/R4RK1 b - - 1 15",
+      "reference": {
+        "board": {
+          "a8": "r",
+          "c8": "b",
+          "f8": "r",
+          "g8": "k",
+          "a7": "p",
+          "e7": "b",
+          "g7": "p",
+          "h7": "p",
+          "b6": "p",
+          "e6": "p",
+          "a5": "n",
+          "d5": "q",
+          "f5": "p",
+          "d4": "P",
+          "f4": "B",
+          "a3": "P",
+          "d3": "B",
+          "e3": "P",
+          "f3": "N",
+          "c2": "Q",
+          "f2": "P",
+          "g2": "P",
+          "h2": "P",
+          "a1": "R",
+          "f1": "R",
+          "g1": "K"
+        },
+        "turn": "b",
+        "castling": "-",
+        "en_passant": "-",
+        "halfmove_clock": 1,
+        "fullmove_number": 15
+      },
+      "pieces": 26,
+      "difficulty": "complex"
+    }
+  ],
+  "design": "3 validation positions (simple, medium, complex) × 4 temperatures × 4 shot counts × 2 instruction styles × 2 independent repetitions = 192. Initial 16 cover every temperature × shot pair, balance instruction styles, and include the two compatible earlier responses. Remaining order randomized; the first 16 are stratified, not randomized with the remaining 176. The test split is not accessed.",
+  "full_plan": "No additional test-set experiment has been selected or authorized. A separate design and authorization are required for later independent evaluation on more positions.",
+  "repetitions": 2,
+  "total_runs": 192,
+  "validation_check_ids": [
+    "031d7509041e3bbb3e57",
+    "2f19a49e4a1487b048b1",
+    "48a84c0595319f85d5aa",
+    "7d4cf10249084d9d9e5b",
+    "c0a471206a06d2c59e51",
+    "329026da4de21f37d04f",
+    "fd0c3b9a56678acc742a",
+    "36c275005edccc1d32d4",
+    "36d95d60c868a1b2f334",
+    "2f0eda6907ac1f63ce8a",
+    "94c95ab63cf38dee19b0",
+    "3b3343e731febac1ad3f",
+    "4922b0a5f9a95b4deac4",
+    "37c903536754dd37d16e",
+    "911340a1112d862152b7",
+    "6a917f19d8fefef33f75"
+  ],
+  "reused_inferences": 2,
+  "source_pilot": "pilot",
+  "updated_utc": "2026-11-12T08:41:26.315458+00:00"
+}

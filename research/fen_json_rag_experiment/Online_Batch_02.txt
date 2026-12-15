@@ -1,0 +1,10 @@
+Convert each FEN to its exact JSON representation. Return JSON only, without Markdown or explanations. Return one top-level object with key "results", whose value is an array of objects {"id":"FEN_001","json":{...}}; include each requested ID exactly once.
+
+Each json object has exactly these six keys: board, turn, castling, en_passant, halfmove_clock, fullmove_number. board is an object mapping each OCCUPIED square (e.g. "a8") to its one-character FEN piece symbol; omit empty squares. Uppercase pieces are white and lowercase pieces are black. Read ranks from 8 down to 1, files a to h; digits skip that many empty squares. turn is the FEN active-color field ("w" or "b"); castling is the FEN castling field exactly, including "-"; en_passant is the FEN target field exactly, including "-", even if no capture is legal. The two clocks are JSON integers copied from the final two FEN fields. Do not infer moves or alter the position.
+
+Positions:
+FEN_006 8/6pp/8/8/P2pk1P1/1K5P/8/8 w - - 1 45
+FEN_007 8/p7/1p4p1/5k1p/1PPK1n2/P4P2/7P/8 b - - 1 37
+FEN_008 6k1/5ppp/8/8/3B4/2P1P2P/2B1K1P1/q7 b - - 5 44
+FEN_009 6k1/p4ppp/8/8/2p5/PbN2PP1/1P1r1K1P/4R3 w - - 2 31
+FEN_010 1r6/8/1P3pk1/4p1p1/1R2PnN1/5P2/3N1K2/8 b - - 2 41

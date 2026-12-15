@@ -1,0 +1,360 @@
+{
+  "status": "separate_preliminary_length_followup",
+  "context_tokens": 8192,
+  "configured_tokens": 4096,
+  "new_calls": 8,
+  "new_reservations": 8,
+  "cumulative_reservations": 12,
+  "execution_seconds": 450.0978664327413,
+  "roundtrip_seconds_sum": 328.7630661781877,
+  "trace_sha256": "fe0985de01bb9cb56d2584891a7ada93adbb6a51e046f87a86acdf3604844858",
+  "cases": {
+    "PILOT_001": {
+      "configured_original_cap": 2048,
+      "original_second_retry": {
+        "id": "PILOT_001",
+        "attempt": 2,
+        "arm": "correction",
+        "configured_tokens": 2048,
+        "generated_tokens": 2048,
+        "prompt_tokens": 558,
+        "preflight_prompt_tokens": null,
+        "finish": "length",
+        "cutoff_phase": "incomplete_visible_json",
+        "reasoning_chars": 3780,
+        "answer_chars": 366,
+        "answer_tail": "f5\": \"n\",\n    \"f4\": \"B\",\n    \"g4\": \"P\",\n    \"b3\": \"P\",\n    \"d3\": \"P\",\n    \"f3\": \"P\",\n    \"a2\": \"P\",\n    \"c",
+        "roundtrip_seconds": 33.69858708791435,
+        "metrics": {
+          "json_valid": false,
+          "validator_pass": false,
+          "errors": [
+            "Return one valid JSON object with no fences or surrounding text."
+          ],
+          "schema_valid": false,
+          "exact_match": false,
+          "board_match": false,
+          "piece_square_errors": null,
+          "incorrect_fields": [
+            "board",
+            "turn",
+            "castling",
+            "en_passant",
+            "halfmove_clock",
+            "fullmove_number"
+          ],
+          "piece_precision": null,
+          "piece_recall": null,
+          "piece_f1": null,
+          "square_accuracy": null
+        }
+      },
+      "same_prompt_replay": {
+        "id": "PILOT_001",
+        "attempt": 0,
+        "arm": "same_prompt_replay",
+        "configured_tokens": 4096,
+        "generated_tokens": 2115,
+        "prompt_tokens": 558,
+        "preflight_prompt_tokens": 558,
+        "finish": "stop",
+        "cutoff_phase": null,
+        "reasoning_chars": 3647,
+        "answer_chars": 559,
+        "answer_tail": "\n  \"turn\": \"b\",\n  \"castling\": \"KQ\",\n  \"en_passant\": \"h3\",\n  \"halfmove_clock\": 0,\n  \"fullmove_number\": 16\n}",
+        "roundtrip_seconds": 34.40991345979273,
+        "metrics": {
+          "json_valid": true,
+          "validator_pass": false,
+          "errors": [
+            "A side has at most eight pawns."
+          ],
+          "schema_valid": true,
+          "exact_match": false,
+          "board_match": false,
+          "piece_square_errors": 12,
+          "incorrect_fields": [
+            "board"
+          ],
+          "piece_precision": 0.7241379310344828,
+          "piece_recall": 0.7777777777777778,
+          "piece_f1": 0.75,
+          "square_accuracy": 0.8125
+        }
+      },
+      "visible_prefix_matches": false,
+      "original_archived_baseline": {
+        "generated_tokens": 2048,
+        "metrics": {
+          "json_valid": false,
+          "validator_pass": false,
+          "errors": [
+            "Return one valid JSON object with no fences or surrounding text."
+          ],
+          "schema_valid": false,
+          "exact_match": false,
+          "board_match": false,
+          "piece_square_errors": null,
+          "incorrect_fields": [
+            "board",
+            "turn",
+            "castling",
+            "en_passant",
+            "halfmove_clock",
+            "fullmove_number"
+          ],
+          "piece_precision": null,
+          "piece_recall": null,
+          "piece_f1": null,
+          "square_accuracy": null
+        }
+      },
+      "higher_budget_baseline": {
+        "id": "PILOT_001",
+        "attempt": 0,
+        "arm": "matched_high_budget_baseline",
+        "configured_tokens": 4096,
+        "generated_tokens": 2154,
+        "prompt_tokens": 184,
+        "preflight_prompt_tokens": 184,
+        "finish": "stop",
+        "cutoff_phase": null,
+        "reasoning_chars": 3970,
+        "answer_chars": 559,
+        "answer_tail": "\n  \"turn\": \"b\",\n  \"castling\": \"KQ\",\n  \"en_passant\": \"h3\",\n  \"halfmove_clock\": 0,\n  \"fullmove_number\": 16\n}",
+        "roundtrip_seconds": 35.2112888302654,
+        "metrics": {
+          "json_valid": true,
+          "validator_pass": false,
+          "errors": [
+            "Use exactly one king per side.",
+            "A side has at most eight pawns."
+          ],
+          "schema_valid": true,
+          "exact_match": false,
+          "board_match": false,
+          "piece_square_errors": 15,
+          "incorrect_fields": [
+            "board"
+          ],
+          "piece_precision": 0.6896551724137931,
+          "piece_recall": 0.7407407407407407,
+          "piece_f1": 0.7142857142857143,
+          "square_accuracy": 0.765625
+        }
+      },
+      "higher_budget_final": {
+        "id": "PILOT_001",
+        "attempt": 2,
+        "arm": "correction",
+        "configured_tokens": 4096,
+        "generated_tokens": 3801,
+        "prompt_tokens": 839,
+        "preflight_prompt_tokens": 839,
+        "finish": "stop",
+        "cutoff_phase": null,
+        "reasoning_chars": 7130,
+        "answer_chars": 1204,
+        "answer_tail": "\n  \"turn\": \"b\",\n  \"castling\": \"KQ\",\n  \"en_passant\": \"h3\",\n  \"halfmove_clock\": 0,\n  \"fullmove_number\": 16\n}",
+        "roundtrip_seconds": 64.86740626767278,
+        "metrics": {
+          "json_valid": false,
+          "validator_pass": false,
+          "errors": [
+            "JSON contains a duplicate key. Use each object key once."
+          ],
+          "schema_valid": false,
+          "exact_match": false,
+          "board_match": false,
+          "piece_square_errors": null,
+          "incorrect_fields": [
+            "board",
+            "turn",
+            "castling",
+            "en_passant",
+            "halfmove_clock",
+            "fullmove_number"
+          ],
+          "piece_precision": null,
+          "piece_recall": null,
+          "piece_f1": null,
+          "square_accuracy": null
+        }
+      },
+      "higher_budget_retry_count": 2,
+      "higher_budget_outcomes": [
+        "no_improvement"
+      ]
+    },
+    "PILOT_005": {
+      "configured_original_cap": 2048,
+      "original_second_retry": {
+        "id": "PILOT_005",
+        "attempt": 2,
+        "arm": "correction",
+        "configured_tokens": 2048,
+        "generated_tokens": 2048,
+        "prompt_tokens": 568,
+        "preflight_prompt_tokens": null,
+        "finish": "length",
+        "cutoff_phase": "incomplete_visible_json",
+        "reasoning_chars": 4520,
+        "answer_chars": 457,
+        "answer_tail": "2\": \"P\",\n    \"e2\": \"P\",\n    \"f2\": \"P\",\n    \"g2\": \"P\",\n    \"h2\": \"P\",\n    \"a1\": \"R\",\n    \"b1\": \"N\",\n    \"c1",
+        "roundtrip_seconds": 32.59894520230591,
+        "metrics": {
+          "json_valid": false,
+          "validator_pass": false,
+          "errors": [
+            "Return one valid JSON object with no fences or surrounding text."
+          ],
+          "schema_valid": false,
+          "exact_match": false,
+          "board_match": false,
+          "piece_square_errors": null,
+          "incorrect_fields": [
+            "board",
+            "turn",
+            "castling",
+            "en_passant",
+            "halfmove_clock",
+            "fullmove_number"
+          ],
+          "piece_precision": null,
+          "piece_recall": null,
+          "piece_f1": null,
+          "square_accuracy": null
+        }
+      },
+      "same_prompt_replay": {
+        "id": "PILOT_005",
+        "attempt": 0,
+        "arm": "same_prompt_replay",
+        "configured_tokens": 4096,
+        "generated_tokens": 2228,
+        "prompt_tokens": 568,
+        "preflight_prompt_tokens": 568,
+        "finish": "stop",
+        "cutoff_phase": null,
+        "reasoning_chars": 3908,
+        "answer_chars": 1050,
+        "answer_tail": "\n  \"turn\": \"b\",\n  \"castling\": \"KQkq\",\n  \"en_passant\": \"-\",\n  \"halfmove_clock\": 0,\n  \"fullmove_number\": 7\n}",
+        "roundtrip_seconds": 36.57864737510681,
+        "metrics": {
+          "json_valid": true,
+          "validator_pass": false,
+          "errors": [
+            "Each piece must be one case-sensitive FEN piece letter.",
+            "A standard board has at most 32 pieces."
+          ],
+          "schema_valid": false,
+          "exact_match": false,
+          "board_match": false,
+          "piece_square_errors": 40,
+          "incorrect_fields": [
+            "board"
+          ],
+          "piece_precision": null,
+          "piece_recall": null,
+          "piece_f1": null,
+          "square_accuracy": null
+        }
+      },
+      "visible_prefix_matches": false,
+      "original_archived_baseline": {
+        "generated_tokens": 1587,
+        "metrics": {
+          "json_valid": true,
+          "validator_pass": false,
+          "errors": [
+            "A standard board has at most 32 pieces.",
+            "A side has at most eight pawns."
+          ],
+          "schema_valid": true,
+          "exact_match": false,
+          "board_match": false,
+          "piece_square_errors": 15,
+          "incorrect_fields": [
+            "board"
+          ],
+          "piece_precision": 0.696969696969697,
+          "piece_recall": 0.7931034482758621,
+          "piece_f1": 0.7419354838709677,
+          "square_accuracy": 0.765625
+        }
+      },
+      "higher_budget_baseline": {
+        "id": "PILOT_005",
+        "attempt": 0,
+        "arm": "matched_high_budget_baseline",
+        "configured_tokens": 4096,
+        "generated_tokens": 1587,
+        "prompt_tokens": 175,
+        "preflight_prompt_tokens": 175,
+        "finish": "stop",
+        "cutoff_phase": null,
+        "reasoning_chars": 2462,
+        "answer_chars": 619,
+        "answer_tail": "\n  \"turn\": \"b\",\n  \"castling\": \"KQkq\",\n  \"en_passant\": \"-\",\n  \"halfmove_clock\": 0,\n  \"fullmove_number\": 7\n}",
+        "roundtrip_seconds": 26.083438334986567,
+        "metrics": {
+          "json_valid": true,
+          "validator_pass": false,
+          "errors": [
+            "A standard board has at most 32 pieces.",
+            "A side has at most eight pawns."
+          ],
+          "schema_valid": true,
+          "exact_match": false,
+          "board_match": false,
+          "piece_square_errors": 15,
+          "incorrect_fields": [
+            "board"
+          ],
+          "piece_precision": 0.696969696969697,
+          "piece_recall": 0.7931034482758621,
+          "piece_f1": 0.7419354838709677,
+          "square_accuracy": 0.765625
+        }
+      },
+      "higher_budget_final": {
+        "id": "PILOT_005",
+        "attempt": 2,
+        "arm": "correction",
+        "configured_tokens": 4096,
+        "generated_tokens": 2133,
+        "prompt_tokens": 568,
+        "preflight_prompt_tokens": 568,
+        "finish": "stop",
+        "cutoff_phase": null,
+        "reasoning_chars": 4520,
+        "answer_chars": 619,
+        "answer_tail": "\n  \"turn\": \"b\",\n  \"castling\": \"KQkq\",\n  \"en_passant\": \"-\",\n  \"halfmove_clock\": 0,\n  \"fullmove_number\": 7\n}",
+        "roundtrip_seconds": 36.131893342360854,
+        "metrics": {
+          "json_valid": true,
+          "validator_pass": false,
+          "errors": [
+            "A standard board has at most 32 pieces.",
+            "A side has at most eight pawns."
+          ],
+          "schema_valid": true,
+          "exact_match": false,
+          "board_match": false,
+          "piece_square_errors": 13,
+          "incorrect_fields": [
+            "board"
+          ],
+          "piece_precision": 0.7272727272727273,
+          "piece_recall": 0.8275862068965517,
+          "piece_f1": 0.7741935483870968,
+          "square_accuracy": 0.796875
+        }
+      },
+      "higher_budget_retry_count": 2,
+      "higher_budget_outcomes": [
+        "no_improvement"
+      ]
+    }
+  }
+}

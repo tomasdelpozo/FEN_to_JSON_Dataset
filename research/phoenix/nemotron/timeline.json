@@ -1,0 +1,14 @@
+{
+  "events": [
+    {
+      "last_completed_before_pause_utc": "2026-11-12T08:53:51.464122+00:00",
+      "resumed_load_utc": "2026-11-12T16:19:00.282483+00:00",
+      "gap_hours": 7.419,
+      "reason": "The experiment was deliberately stopped to correct the operational truncation gate before the laptop entered Modern Standby; the long pause coincides with the laptop standby period. Codex quota exhaustion is not established by accessible logs.",
+      "laptop_modern_standby_entered_utc": "2026-11-12T08:54:17+00:00",
+      "laptop_modern_standby_exited_utc": "2026-11-12T16:16:52+00:00",
+      "source": "Windows System event log: Kernel-Power event 506 (Idle Timeout), event 507 (Power Button)"
+    }
+  ],
+  "note": "Execution spans a long interruption coincident with laptop standby; potential temporal and hardware drift are limitations."
+}

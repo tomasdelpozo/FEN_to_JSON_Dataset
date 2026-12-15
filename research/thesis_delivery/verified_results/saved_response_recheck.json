@@ -1,0 +1,44 @@
+{
+  "strict_replay": {
+    "nemotron_resultados_completos.json": {
+      "coverage": {
+        "completed": 192
+      },
+      "references": 192,
+      "strict_exact": 20,
+      "strict_objects": 183
+    },
+    "cribado_15/resultados_finales.json": {
+      "coverage": {
+        "completed": 36,
+        "skipped_time": 6,
+        "load_error": 3
+      },
+      "references": 36,
+      "strict_exact": 2,
+      "strict_objects": 18
+    }
+  },
+  "online_from_raw": {
+    "deepseek": {
+      "raw_batch_parses": true,
+      "positions": 20,
+      "strict_exact_content": 18
+    },
+    "chatgpt": {
+      "raw_batch_parses": false,
+      "positions": 20,
+      "strict_exact_content": 20
+    },
+    "gemini": {
+      "raw_batch_parses": true,
+      "positions": 20,
+      "strict_exact_content": 20
+    },
+    "claude": {
+      "raw_batch_parses": true,
+      "positions": 20,
+      "strict_exact_content": 19
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "sources": {
+    "dataset_manifest": {
+      "file": "generation_manifest.json",
+      "sha256": "bdf66a321c041977ce2663fa166fc4b8c4139f83812e3a979092e7bf37c6ba3e"
+    },
+    "dataset_validation": {
+      "file": "validation_summary.json",
+      "sha256": "d83cb701dc2a2ede19a1b0b043940f2cc9056b2affd0a5e82d2c828e176f9954"
+    },
+    "dataset_stats": {
+      "file": "statistics.json",
+      "sha256": "6a339d1ad5bea251ffca1ad245a7aeffbf9dd02b0c8abaeba991098b24871a7d"
+    },
+    "legacy": {
+      "file": "resultados_benchmark.json",
+      "sha256": "1ee7b9af33f70e85240b295314501dd34064effa0d2aa6c8d45798bfc1043886"
+    },
+    "screen": {
+      "file": "resultados_finales.json",
+      "sha256": "e2120f9e94e66e6f9429a22bf9f1230fa34153c095b28839117fdb817198cc1e"
+    },
+    "nemotron": {
+      "file": "nemotron_resultados_completos.json",
+      "sha256": "896812e27138cd4842ccd355baed76fe6f319863a0758e1a7c22cc6b94596856"
+    },
+    "rag_rows": {
+      "file": "resultados_modelos_locales.json",
+      "sha256": "f85e03cebba4ab70d2c87a4b52b168aa18a778284bd2c2ff52a1f29f0b9a4247"
+    },
+    "rag_audit": {
+      "file": "audit_results.json",
+      "sha256": "8d556f0616ae8b9c9f9c9a8ec91a3842e954d6b7ac8bb288fcaa890c03dae3d0"
+    },
+    "online": {
+      "file": "online_evaluation.json",
+      "sha256": "46f05563ba80f1281dcbd115bc8400fee5bd214463d2d62a5d80dde90be6ebfb"
+    },
+    "phoenix_status": {
+      "file": "phoenix_status.json",
+      "sha256": "eb9334853671b98744afe30029feabeca8ccbfdf3d26d296677a8ace416cbb0b"
+    },
+    "agent_live": {
+      "file": "live_summary.json",
+      "sha256": "2f07ed03c1bafe0ba38a72e8dcea5bdd1489200b5f82eb835acc1118cd3069bd"
+    },
+    "agent_high": {
+      "file": "high_budget_summary.json",
+      "sha256": "ce9ed6120fd522ba02b3482a02d51982c8069a3e273e0594976c5a59c5c5092d"
+    }
+  },
+  "dataset_files_verified": {
+    "train": {
+      "rows": 80000,
+      "sha256": "0611866af713cdd24b78f0ddf3278c8866104fb9701b22a03517e9c979138592"
+    },
+    "validation": {
+      "rows": 10000,
+      "sha256": "212aca1046cfd8a24f5696644b956f5773c6e2f587e601b12651900872141121"
+    },
+    "test": {
+      "rows": 10000,
+      "sha256": "614821be75a9d973aa1fbbf97868dfbc3814c19a22ce80e239cb098b48507fca"
+    }
+  }
+}

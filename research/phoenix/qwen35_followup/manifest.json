@@ -1,0 +1,105 @@
+{
+  "source_sha256": "e2120f9e94e66e6f9429a22bf9f1230fa34153c095b28839117fdb817198cc1e",
+  "positions": [
+    {
+      "id": "validation:9955",
+      "fen": "4q1KQ/8/6k1/8/8/8/8/8 w - - 1 65",
+      "reference": {
+        "board": {
+          "e8": "q",
+          "g8": "K",
+          "h8": "Q",
+          "g6": "k"
+        },
+        "turn": "w",
+        "castling": "-",
+        "en_passant": "-",
+        "halfmove_clock": 1,
+        "fullmove_number": 65
+      },
+      "pieces": 4,
+      "difficulty": "simple"
+    },
+    {
+      "id": "validation:1398",
+      "fen": "6B1/p7/1pp3p1/7p/8/4N3/PKP2P1k/8 w - h6 0 33",
+      "reference": {
+        "board": {
+          "g8": "B",
+          "a7": "p",
+          "b6": "p",
+          "c6": "p",
+          "g6": "p",
+          "h5": "p",
+          "e3": "N",
+          "a2": "P",
+          "b2": "K",
+          "c2": "P",
+          "f2": "P",
+          "h2": "k"
+        },
+        "turn": "w",
+        "castling": "-",
+        "en_passant": "h6",
+        "halfmove_clock": 0,
+        "fullmove_number": 33
+      },
+      "pieces": 12,
+      "difficulty": "medium"
+    },
+    {
+      "id": "validation:8800",
+      "fen": "r2qkbnr/ppp2p1p/3p2p1/4n2Q/2B1P3/2N4P/PPPP1PP1/R1B1K2R w KQkq - 0 8",
+      "reference": {
+        "board": {
+          "a8": "r",
+          "d8": "q",
+          "e8": "k",
+          "f8": "b",
+          "g8": "n",
+          "h8": "r",
+          "a7": "p",
+          "b7": "p",
+          "c7": "p",
+          "f7": "p",
+          "h7": "p",
+          "d6": "p",
+          "g6": "p",
+          "e5": "n",
+          "h5": "Q",
+          "c4": "B",
+          "e4": "P",
+          "c3": "N",
+          "h3": "P",
+          "a2": "P",
+          "b2": "P",
+          "c2": "P",
+          "d2": "P",
+          "f2": "P",
+          "g2": "P",
+          "a1": "R",
+          "c1": "B",
+          "e1": "K",
+          "h1": "R"
+        },
+        "turn": "w",
+        "castling": "KQkq",
+        "en_passant": "-",
+        "halfmove_clock": 0,
+        "fullmove_number": 8
+      },
+      "pieces": 29,
+      "difficulty": "complex"
+    }
+  ],
+  "demonstrations": [
+    "train:23947",
+    "train:62008",
+    "train:15637",
+    "train:33363",
+    "train:40283"
+  ],
+  "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+  "temperature": 0.0,
+  "selection": "original screening positions"
+}

@@ -1,0 +1,8 @@
+{
+  "recorded_utc": "2026-11-12T16:37:01.083123+00:00",
+  "platform": "Linux-6.8.0-124-generic-x86_64-with-glibc2.35",
+  "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+  "gpu_name_total_mib_driver": "NVIDIA TITAN Xp, 12288, 570.144",
+  "llama_server_binary_sha256": "46b62e67b3c2b76f1d3ca365aa47053532ce9c77e4139f05e09097b30a3d700e",
+  "power_and_vram_measurement": "device-wide, sampled at 0.5s; energy includes baseline; other-user GPU compute causes pause"
+}

@@ -1,0 +1,76 @@
+{
+  "created_utc": "2026-11-20T11:19:12Z",
+  "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+  "platform": "Linux-6.8.0-124-generic-x86_64-with-glibc2.35",
+  "torch": "2.3.1+cu118",
+  "transformers": "4.44.2",
+  "reportlab": "5.1.0",
+  "cuda_runtime": "11.8",
+  "gpu": "NVIDIA TITAN Xp",
+  "models": [
+    {
+      "repo": "Qwen/Qwen2.5-1.5B-Instruct",
+      "snapshot": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+      "files": [
+        {
+          "name": "config.json",
+          "bytes": 660,
+          "sha256": "98d2ff8cc47488d08a2b0b3acf4eb99ef210779b42bd48605f6b8e36acdbf670"
+        },
+        {
+          "name": "generation_config.json",
+          "bytes": 242,
+          "sha256": "e558847a8b4402616f1273797b015104dc266fe4b520056fca88823ba8f8ebe6"
+        },
+        {
+          "name": "model.safetensors",
+          "bytes": 3087467144,
+          "sha256": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee"
+        },
+        {
+          "name": "tokenizer.json",
+          "bytes": 7031645,
+          "sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "bytes": 7305,
+          "sha256": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583"
+        },
+        {
+          "name": "vocab.json",
+          "bytes": 2776833,
+          "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+        }
+      ]
+    },
+    {
+      "repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB",
+      "snapshot": "1db54d5b12533ff1bcaa8e42cf4c667988a1f1be",
+      "files": [
+        {
+          "name": "Nemotron-3.5-Bolt-E4B-Q4_K_M.gguf",
+          "bytes": 6180446208,
+          "sha256": "c8af2b8aea10a690a1d9491db744a9446660173cb38fc489612b556615a69612"
+        }
+      ]
+    }
+  ],
+  "code_sha256": {
+    "runner.py": "c1e9561d4577095dca4299292bdc8742051df7627fa8e41d5ef5e028464b24e7",
+    "evaluation.py": "b0b1304153e721ac64aa423bb46bc631cdaae81606df9be5807e0be71062e26c",
+    "preliminary_report.py": "ebb37e23af1279811d98e8ea0174068f7caf6c91770817c744d53991cebd186f",
+    "prepare_demonstrations.py": "bc25efa4c9bb881747fda88e344814eeaea4dfa41f9a37483e16b70dcaf46008",
+    "benchmark_fens.json": "72ae28fe67027bb3ed8b4d8e9e545456bc771c718857f7f080569e48ebf7dd91",
+    "benchmark_ground_truth.json": "a8653aede0709d63bd5691c9cda7730e34ba71f06b446bbd37bd4dfd0896fb7b",
+    "demonstrations_v3.json": "03e124ab4e53ab262812000f20e931949e85b8417380b12605fdb92b99ac3bbf"
+  },
+  "max_requests": 200,
+  "planned_requests": 160,
+  "generation": {
+    "temperature": 0,
+    "max_new_tokens": 2048,
+    "repetition_penalty": 1.0,
+    "single_run_per_condition": true
+  }
+}

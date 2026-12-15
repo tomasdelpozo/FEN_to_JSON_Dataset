@@ -1,0 +1,51 @@
+QWEN3.5 9B · REPETICIÓN DEL CRIBADO FEN A JSON
+10 de diciembre de 2026 · Phoenix · Tres posiciones de validación
+Inicio 18:02:36, fin 18:46:45 (hora de Madrid). Tiempo total de pared: 44 min 09 s.
+
+Fin de secuencia: 3/3. JSON estricto: 0/3. Coincidencia exacta: 0/3.
+Errores de casilla de media: N/D (n=0).
+Precisión de metadatos: No evaluable (n=0).
+Diagnóstico tras retirar dos tokens especiales al final: 3/3 objetos exactos; 0 errores de casilla en cada posición; metadatos 15/15.
+
+RESULTADOS POR POSICIÓN
+
+P1 · validation:9955 · Fin de secuencia
+  Generación: 755,06 s; 1088 tokens de entrada, 5023 generados.
+  JSON estricto: No; coincidencia exacta: No.
+  Errores de casilla: N/D; metadatos: N/D.
+
+P2 · validation:1398 · Fin de secuencia
+  Generación: 774,44 s; 1096 tokens de entrada, 5647 generados.
+  JSON estricto: No; coincidencia exacta: No.
+  Errores de casilla: N/D; metadatos: N/D.
+
+P3 · validation:8800 · Fin de secuencia
+  Generación: 951,52 s; 1116 tokens de entrada, 6875 generados.
+  JSON estricto: No; coincidencia exacta: No.
+  Errores de casilla: N/D; metadatos: N/D.
+
+TOKENS ESPECIALES Y PUNTUACIÓN
+El evaluador recibió las tres respuestas con <|im_end|> y <|endoftext|> al final del objeto. La definición original de JSON estricto no acepta ese sufijo. Sin normalización, ninguna respuesta tiene un objeto puntuable para casillas o metadatos.
+El tokenizador del checkpoint marca ambos como especiales. Como diagnóstico, se eliminó únicamente ese sufijo exacto, sin corregir ni cambiar el contenido JSON. Los tres objetos resultantes igualan la referencia en los seis campos. Este diagnóstico se informa por separado y no modifica las puntuaciones estrictas.
+
+CONFIGURACIÓN Y EVALUACIÓN
+Modelo Qwen/Qwen3.5-9B, HF, NF4; revisión c202236235762e1c871ad0ccb60c8ee5ba337b9a.
+Prompt guiado five-shot del cribado, con las mismas demostraciones en el mismo orden: train:23947, train:62008, train:15637, train:33363, train:40283.
+Decodificación greedy (do_sample=False; temperatura nominal 0) y penalización de repetición de 1,1.
+Se comprobó la igualdad del prompt y de la plantilla con la solicitud original archivada.
+Cada posición se ejecutó en un proceso independiente, sin historial ni salida de otra posición.
+Entorno registrado: PyTorch 2.6.0+cu118, Transformers 5.20.2; contexto del modelo: 262144 tokens.
+Se retiraron el límite de tiempo de 300 s y el límite de 4.096 tokens. Se conservó únicamente la ventana del modelo.
+JSON estricto: un valor JSON sin envoltorio ni claves duplicadas. Exact match: objeto estricto con los seis campos iguales a la referencia, incluidos sus tipos.
+Errores de casilla: una discrepancia por coordenada válida si hay una pieza incorrecta, ausente o extra. Las coordenadas inválidas se registran aparte.
+Metadatos: coincidencias exactas en turn, castling, en_passant, halfmove_clock y fullmove_number; un campo ausente cuenta como incorrecto.
+Para los diagnósticos se admitió extraer un único bloque Markdown. Las respuestas sin objeto utilizable o sin terminar quedan sin puntuación diagnóstica.
+
+COMPARACIÓN CON EL CRIBADO ORIGINAL
+P1 se cortó a los 300,28 s tras 1.967 tokens y P2/P3 se omitieron por la política de tiempo.
+Esta repetición conserva las tres posiciones. El tamaño de la muestra limita la generalización.
+
+ARCHIVO Y TRAZABILIDAD
+Original: outputs/cribado_15/resultados_finales.json.
+SHA-256 del archivo original: e2120f9e94e66e6f9429a22bf9f1230fa34153c095b28839117fdb817198cc1e.
+El JSON adjunto contiene prompts, respuestas brutas, referencias, evaluación completa y marcas de tiempo.

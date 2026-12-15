@@ -1,0 +1,166 @@
+{
+  "model": "Gemma 3 4B",
+  "revision": "093f9f388b31de276ce2de164bdc2081324b9767",
+  "mode": "fp32",
+  "position_id": "validation:1398",
+  "fen": "6B1/p7/1pp3p1/7p/8/4N3/PKP2P1k/8 w - h6 0 33",
+  "reference": {
+    "board": {
+      "g8": "B",
+      "a7": "p",
+      "b6": "p",
+      "c6": "p",
+      "g6": "p",
+      "h5": "p",
+      "e3": "N",
+      "a2": "P",
+      "b2": "K",
+      "c2": "P",
+      "f2": "P",
+      "h2": "k"
+    },
+    "turn": "w",
+    "castling": "-",
+    "en_passant": "h6",
+    "halfmove_clock": 0,
+    "fullmove_number": 33
+  },
+  "torch_version": "2.6.0+cu118",
+  "transformers_version": "5.20.2",
+  "started_utc": "2026-12-11T13:38:14.531591+00:00",
+  "load_settings": {
+    "weights": "NF4 double quant",
+    "compute": "FP32",
+    "dtype": "FP32",
+    "model_class": "Gemma3ForConditionalGeneration"
+  },
+  "load_seconds": 10.616602351889014,
+  "archived_template_match": null,
+  "user_prompt": "Convert the FEN into exactly one JSON object with keys board, turn, castling, en_passant, halfmove_clock, fullmove_number. Read the first FEN field rank by rank from rank 8 down to rank 1; within each rank advance from file a to h. A digit advances that many empty squares. For every piece letter, add the current coordinate to board and use the same single letter, preserving case. Do not include empty squares. Copy the next three FEN fields exactly as strings to turn, castling and en_passant, including \"-\". Convert the last two fields to integer halfmove_clock and fullmove_number. Output only valid JSON, no markdown or explanation.\n\nExample\nFEN: 8/8/5R2/P4p2/3KpP2/8/3k4/8 w - - 0 50\nJSON: {\"board\":{\"f6\":\"R\",\"a5\":\"P\",\"f5\":\"p\",\"d4\":\"K\",\"e4\":\"p\",\"f4\":\"P\",\"d2\":\"k\"},\"turn\":\"w\",\"castling\":\"-\",\"en_passant\":\"-\",\"halfmove_clock\":0,\"fullmove_number\":50}\n\nExample\nFEN: 5r2/8/p1p2r2/1p4kp/3KBp2/PR6/1PP2P2/8 w - b6 0 39\nJSON: {\"board\":{\"f8\":\"r\",\"a6\":\"p\",\"c6\":\"p\",\"f6\":\"r\",\"b5\":\"p\",\"g5\":\"k\",\"h5\":\"p\",\"d4\":\"K\",\"e4\":\"B\",\"f4\":\"p\",\"a3\":\"P\",\"b3\":\"R\",\"b2\":\"P\",\"c2\":\"P\",\"f2\":\"P\"},\"turn\":\"w\",\"castling\":\"-\",\"en_passant\":\"b6\",\"halfmove_clock\":0,\"fullmove_number\":39}\n\nExample\nFEN: r1bqk2r/pp3ppp/2n1pn2/2bp4/2P2B2/P1N4P/1P2PPP1/R2QKBNR b KQkq - 4 8\nJSON: {\"board\":{\"a8\":\"r\",\"c8\":\"b\",\"d8\":\"q\",\"e8\":\"k\",\"h8\":\"r\",\"a7\":\"p\",\"b7\":\"p\",\"f7\":\"p\",\"g7\":\"p\",\"h7\":\"p\",\"c6\":\"n\",\"e6\":\"p\",\"f6\":\"n\",\"c5\":\"b\",\"d5\":\"p\",\"c4\":\"P\",\"f4\":\"B\",\"a3\":\"P\",\"c3\":\"N\",\"h3\":\"P\",\"b2\":\"P\",\"e2\":\"P\",\"f2\":\"P\",\"g2\":\"P\",\"a1\":\"R\",\"d1\":\"Q\",\"e1\":\"K\",\"f1\":\"B\",\"g1\":\"N\",\"h1\":\"R\"},\"turn\":\"b\",\"castling\":\"KQkq\",\"en_passant\":\"-\",\"halfmove_clock\":4,\"fullmove_number\":8}\n\nExample\nFEN: 4r2k/5pp1/7p/4P3/8/PQ5P/1Pr2PP1/R3R1K1 b - - 3 24\nJSON: {\"board\":{\"e8\":\"r\",\"h8\":\"k\",\"f7\":\"p\",\"g7\":\"p\",\"h6\":\"p\",\"e5\":\"P\",\"a3\":\"P\",\"b3\":\"Q\",\"h3\":\"P\",\"b2\":\"P\",\"c2\":\"r\",\"f2\":\"P\",\"g2\":\"P\",\"a1\":\"R\",\"e1\":\"R\",\"g1\":\"K\"},\"turn\":\"b\",\"castling\":\"-\",\"en_passant\":\"-\",\"halfmove_clock\":3,\"fullmove_number\":24}\n\nExample\nFEN: r1b2rk1/p3b1pp/1p2p3/n2q1p2/3P1B2/P2BPN2/2Q2PPP/R4RK1 b - - 1 15\nJSON: {\"board\":{\"a8\":\"r\",\"c8\":\"b\",\"f8\":\"r\",\"g8\":\"k\",\"a7\":\"p\",\"e7\":\"b\",\"g7\":\"p\",\"h7\":\"p\",\"b6\":\"p\",\"e6\":\"p\",\"a5\":\"n\",\"d5\":\"q\",\"f5\":\"p\",\"d4\":\"P\",\"f4\":\"B\",\"a3\":\"P\",\"d3\":\"B\",\"e3\":\"P\",\"f3\":\"N\",\"c2\":\"Q\",\"f2\":\"P\",\"g2\":\"P\",\"h2\":\"P\",\"a1\":\"R\",\"f1\":\"R\",\"g1\":\"K\"},\"turn\":\"b\",\"castling\":\"-\",\"en_passant\":\"-\",\"halfmove_clock\":1,\"fullmove_number\":15}\n\nNow convert this FEN:\n6B1/p7/1pp3p1/7p/8/4N3/PKP2P1k/8 w - h6 0 33\nJSON:",
+  "formatted_prompt": "<bos><start_of_turn>user\nConvert the FEN into exactly one JSON object with keys board, turn, castling, en_passant, halfmove_clock, fullmove_number. Read the first FEN field rank by rank from rank 8 down to rank 1; within each rank advance from file a to h. A digit advances that many empty squares. For every piece letter, add the current coordinate to board and use the same single letter, preserving case. Do not include empty squares. Copy the next three FEN fields exactly as strings to turn, castling and en_passant, including \"-\". Convert the last two fields to integer halfmove_clock and fullmove_number. Output only valid JSON, no markdown or explanation.\n\nExample\nFEN: 8/8/5R2/P4p2/3KpP2/8/3k4/8 w - - 0 50\nJSON: {\"board\":{\"f6\":\"R\",\"a5\":\"P\",\"f5\":\"p\",\"d4\":\"K\",\"e4\":\"p\",\"f4\":\"P\",\"d2\":\"k\"},\"turn\":\"w\",\"castling\":\"-\",\"en_passant\":\"-\",\"halfmove_clock\":0,\"fullmove_number\":50}\n\nExample\nFEN: 5r2/8/p1p2r2/1p4kp/3KBp2/PR6/1PP2P2/8 w - b6 0 39\nJSON: {\"board\":{\"f8\":\"r\",\"a6\":\"p\",\"c6\":\"p\",\"f6\":\"r\",\"b5\":\"p\",\"g5\":\"k\",\"h5\":\"p\",\"d4\":\"K\",\"e4\":\"B\",\"f4\":\"p\",\"a3\":\"P\",\"b3\":\"R\",\"b2\":\"P\",\"c2\":\"P\",\"f2\":\"P\"},\"turn\":\"w\",\"castling\":\"-\",\"en_passant\":\"b6\",\"halfmove_clock\":0,\"fullmove_number\":39}\n\nExample\nFEN: r1bqk2r/pp3ppp/2n1pn2/2bp4/2P2B2/P1N4P/1P2PPP1/R2QKBNR b KQkq - 4 8\nJSON: {\"board\":{\"a8\":\"r\",\"c8\":\"b\",\"d8\":\"q\",\"e8\":\"k\",\"h8\":\"r\",\"a7\":\"p\",\"b7\":\"p\",\"f7\":\"p\",\"g7\":\"p\",\"h7\":\"p\",\"c6\":\"n\",\"e6\":\"p\",\"f6\":\"n\",\"c5\":\"b\",\"d5\":\"p\",\"c4\":\"P\",\"f4\":\"B\",\"a3\":\"P\",\"c3\":\"N\",\"h3\":\"P\",\"b2\":\"P\",\"e2\":\"P\",\"f2\":\"P\",\"g2\":\"P\",\"a1\":\"R\",\"d1\":\"Q\",\"e1\":\"K\",\"f1\":\"B\",\"g1\":\"N\",\"h1\":\"R\"},\"turn\":\"b\",\"castling\":\"KQkq\",\"en_passant\":\"-\",\"halfmove_clock\":4,\"fullmove_number\":8}\n\nExample\nFEN: 4r2k/5pp1/7p/4P3/8/PQ5P/1Pr2PP1/R3R1K1 b - - 3 24\nJSON: {\"board\":{\"e8\":\"r\",\"h8\":\"k\",\"f7\":\"p\",\"g7\":\"p\",\"h6\":\"p\",\"e5\":\"P\",\"a3\":\"P\",\"b3\":\"Q\",\"h3\":\"P\",\"b2\":\"P\",\"c2\":\"r\",\"f2\":\"P\",\"g2\":\"P\",\"a1\":\"R\",\"e1\":\"R\",\"g1\":\"K\"},\"turn\":\"b\",\"castling\":\"-\",\"en_passant\":\"-\",\"halfmove_clock\":3,\"fullmove_number\":24}\n\nExample\nFEN: r1b2rk1/p3b1pp/1p2p3/n2q1p2/3P1B2/P2BPN2/2Q2PPP/R4RK1 b - - 1 15\nJSON: {\"board\":{\"a8\":\"r\",\"c8\":\"b\",\"f8\":\"r\",\"g8\":\"k\",\"a7\":\"p\",\"e7\":\"b\",\"g7\":\"p\",\"h7\":\"p\",\"b6\":\"p\",\"e6\":\"p\",\"a5\":\"n\",\"d5\":\"q\",\"f5\":\"p\",\"d4\":\"P\",\"f4\":\"B\",\"a3\":\"P\",\"d3\":\"B\",\"e3\":\"P\",\"f3\":\"N\",\"c2\":\"Q\",\"f2\":\"P\",\"g2\":\"P\",\"h2\":\"P\",\"a1\":\"R\",\"f1\":\"R\",\"g1\":\"K\"},\"turn\":\"b\",\"castling\":\"-\",\"en_passant\":\"-\",\"halfmove_clock\":1,\"fullmove_number\":15}\n\nNow convert this FEN:\n6B1/p7/1pp3p1/7p/8/4N3/PKP2P1k/8 w - h6 0 33\nJSON:<end_of_turn>\n<start_of_turn>model\n",
+  "generation_parameters": {
+    "do_sample": false,
+    "repetition_penalty": 1.1,
+    "max_time": null,
+    "pad_token_id": 1,
+    "max_length": 131072,
+    "max_new_tokens": null
+  },
+  "input_tokens": 1119,
+  "finish_reason": "eos",
+  "output_tokens": 277,
+  "raw_response": "```json\n{\"board\":{\"a1\":\"b\",\"c1\":\"B\",\"d1\":\"I\",\"e1\":\"P\",\"f1\":\"T\",\"g1\":\"P\",\"h1\":\"K\",\"a2\":\"P\",\"b2\":\"P\",\"c2\":\"P\",\"d2\":\"P\",\"e2\":\"P\",\"f2\":\"P\",\"g2\":\"P\",\"h2\":\"P\",\"a3\":\"P\",\"b3\":\"P\",\"c3\":\"P\",\"d3\":\"P\",\"e3\":\"P\",\"f3\":\"P\",\"g3\":\"P\",\"h3\":\"P\",\"a4\":\"P\",\"b4\":\"P\",\"c4\":\"P\",\"d4\":\"P\",\"e4\":\"P\",\"f4\":\"P\",\"g4\":\"P\",\"h4\":\"P\",\"a5\":\"P\",\"b5\":\"P\",\"c5\":\"P\",\"d5\":\"P\",\"e5\":\"P\",\"f5\":\"P\",\"g5\":\"P\",\"h5\":\"P\",\"a6\":\"P\",\"b6\":\"H\",\"c6\":\"-\",\"d6\":\"-\",\"e6\":\"-\",\"f6\":\"-\",\"g6\":\"-\",\"h6\":\"-\"},\"turn\":\"w\",\"castling\":\"-\",\"en_passant\":\"h6\",\"halfmove_clock\":0,\"fullmove_number\":33}\n```<end_of_turn>",
+  "visible_response": "```json\n{\"board\":{\"a1\":\"b\",\"c1\":\"B\",\"d1\":\"I\",\"e1\":\"P\",\"f1\":\"T\",\"g1\":\"P\",\"h1\":\"K\",\"a2\":\"P\",\"b2\":\"P\",\"c2\":\"P\",\"d2\":\"P\",\"e2\":\"P\",\"f2\":\"P\",\"g2\":\"P\",\"h2\":\"P\",\"a3\":\"P\",\"b3\":\"P\",\"c3\":\"P\",\"d3\":\"P\",\"e3\":\"P\",\"f3\":\"P\",\"g3\":\"P\",\"h3\":\"P\",\"a4\":\"P\",\"b4\":\"P\",\"c4\":\"P\",\"d4\":\"P\",\"e4\":\"P\",\"f4\":\"P\",\"g4\":\"P\",\"h4\":\"P\",\"a5\":\"P\",\"b5\":\"P\",\"c5\":\"P\",\"d5\":\"P\",\"e5\":\"P\",\"f5\":\"P\",\"g5\":\"P\",\"h5\":\"P\",\"a6\":\"P\",\"b6\":\"H\",\"c6\":\"-\",\"d6\":\"-\",\"e6\":\"-\",\"f6\":\"-\",\"g6\":\"-\",\"h6\":\"-\"},\"turn\":\"w\",\"castling\":\"-\",\"en_passant\":\"h6\",\"halfmove_clock\":0,\"fullmove_number\":33}\n```",
+  "reasoning": null,
+  "final_response": "```json\n{\"board\":{\"a1\":\"b\",\"c1\":\"B\",\"d1\":\"I\",\"e1\":\"P\",\"f1\":\"T\",\"g1\":\"P\",\"h1\":\"K\",\"a2\":\"P\",\"b2\":\"P\",\"c2\":\"P\",\"d2\":\"P\",\"e2\":\"P\",\"f2\":\"P\",\"g2\":\"P\",\"h2\":\"P\",\"a3\":\"P\",\"b3\":\"P\",\"c3\":\"P\",\"d3\":\"P\",\"e3\":\"P\",\"f3\":\"P\",\"g3\":\"P\",\"h3\":\"P\",\"a4\":\"P\",\"b4\":\"P\",\"c4\":\"P\",\"d4\":\"P\",\"e4\":\"P\",\"f4\":\"P\",\"g4\":\"P\",\"h4\":\"P\",\"a5\":\"P\",\"b5\":\"P\",\"c5\":\"P\",\"d5\":\"P\",\"e5\":\"P\",\"f5\":\"P\",\"g5\":\"P\",\"h5\":\"P\",\"a6\":\"P\",\"b6\":\"H\",\"c6\":\"-\",\"d6\":\"-\",\"e6\":\"-\",\"f6\":\"-\",\"g6\":\"-\",\"h6\":\"-\"},\"turn\":\"w\",\"castling\":\"-\",\"en_passant\":\"h6\",\"halfmove_clock\":0,\"fullmove_number\":33}\n```",
+  "reasoning_separation": "no_visible_markers",
+  "screening_score": {
+    "strict_json": false,
+    "exact_match": false,
+    "square_errors": 46,
+    "invalid_board_coordinates": 0,
+    "metadata_correct": 5,
+    "metadata_total": 5,
+    "details": {
+      "evaluable": true,
+      "strict_json": false,
+      "extracted": true,
+      "schema_correct": false,
+      "schema_errors": [
+        "board squares/symbols"
+      ],
+      "fields": {
+        "board": false,
+        "turn": true,
+        "castling": true,
+        "en_passant": true,
+        "halfmove_clock": true,
+        "fullmove_number": true
+      },
+      "semantic_correct": false,
+      "fully_correct": false,
+      "board_metrics": {
+        "correctly_placed": 3,
+        "missing": {
+          "g8": "B",
+          "a7": "p"
+        },
+        "extra": {
+          "a1": "b",
+          "c1": "B",
+          "d1": "I",
+          "e1": "P",
+          "f1": "T",
+          "g1": "P",
+          "h1": "K",
+          "d2": "P",
+          "e2": "P",
+          "g2": "P",
+          "a3": "P",
+          "b3": "P",
+          "c3": "P",
+          "d3": "P",
+          "f3": "P",
+          "g3": "P",
+          "h3": "P",
+          "a4": "P",
+          "b4": "P",
+          "c4": "P",
+          "d4": "P",
+          "e4": "P",
+          "f4": "P",
+          "g4": "P",
+          "h4": "P",
+          "a5": "P",
+          "b5": "P",
+          "c5": "P",
+          "d5": "P",
+          "e5": "P",
+          "f5": "P",
+          "g5": "P",
+          "a6": "P",
+          "d6": "-",
+          "e6": "-",
+          "f6": "-",
+          "h6": "-"
+        },
+        "wrong_piece": {
+          "h5": {
+            "expected": "p",
+            "actual": "P"
+          },
+          "b2": {
+            "expected": "K",
+            "actual": "P"
+          },
+          "c6": {
+            "expected": "p",
+            "actual": "-"
+          },
+          "g6": {
+            "expected": "p",
+            "actual": "-"
+          },
+          "b6": {
+            "expected": "p",
+            "actual": "H"
+          },
+          "h2": {
+            "expected": "k",
+            "actual": "P"
+          },
+          "e3": {
+            "expected": "N",
+            "actual": "P"
+          }
+        },
+        "opposite_color_same_square": 1,
+        "possible_misplaced_same_symbol": 1
+      },
+      "canonical": "{\"board\":{\"a1\":\"b\",\"a2\":\"P\",\"a3\":\"P\",\"a4\":\"P\",\"a5\":\"P\",\"a6\":\"P\",\"b2\":\"P\",\"b3\":\"P\",\"b4\":\"P\",\"b5\":\"P\",\"b6\":\"H\",\"c1\":\"B\",\"c2\":\"P\",\"c3\":\"P\",\"c4\":\"P\",\"c5\":\"P\",\"c6\":\"-\",\"d1\":\"I\",\"d2\":\"P\",\"d3\":\"P\",\"d4\":\"P\",\"d5\":\"P\",\"d6\":\"-\",\"e1\":\"P\",\"e2\":\"P\",\"e3\":\"P\",\"e4\":\"P\",\"e5\":\"P\",\"e6\":\"-\",\"f1\":\"T\",\"f2\":\"P\",\"f3\":\"P\",\"f4\":\"P\",\"f5\":\"P\",\"f6\":\"-\",\"g1\":\"P\",\"g2\":\"P\",\"g3\":\"P\",\"g4\":\"P\",\"g5\":\"P\",\"g6\":\"-\",\"h1\":\"K\",\"h2\":\"P\",\"h3\":\"P\",\"h4\":\"P\",\"h5\":\"P\",\"h6\":\"-\"},\"castling\":\"-\",\"en_passant\":\"h6\",\"fullmove_number\":33,\"halfmove_clock\":0,\"turn\":\"w\"}",
+      "status": "complete"
+    }
+  },
+  "elapsed_s": 39.618693782016635,
+  "ended_utc": "2026-12-11T13:39:04.803584+00:00"
+}

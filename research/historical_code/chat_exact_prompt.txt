@@ -1,0 +1,23 @@
+Convert chess FEN strings to JSON. Output exactly one valid JSON object for the final FEN, with no markdown or explanation.
+
+Rules:
+- Use exactly these keys: board, turn, castling, en_passant, halfmove_clock, fullmove_number.
+- board maps occupied squares to single FEN piece symbols (uppercase white, lowercase black).
+- FEN ranks go from 8 to 1; files go from a to h. Digits represent empty squares.
+- Preserve turn, castling and en_passant exactly as written.
+- halfmove_clock and fullmove_number must be integers.
+
+Example 1
+FEN: 8/8/8/8/8/8/8/K6k w - - 0 1
+JSON:
+{"board":{"a1":"K","h1":"k"},"turn":"w","castling":"-","en_passant":"-","halfmove_clock":0,"fullmove_number":1}
+
+Example 2
+FEN: 8/3k4/8/4Pp2/8/8/4K3/8 b - e3 12 35
+JSON:
+{"board":{"d7":"k","e5":"P","f5":"p","e2":"K"},"turn":"b","castling":"-","en_passant":"e3","halfmove_clock":12,"fullmove_number":35}
+
+Now convert this FEN:
+rn1qk1nr/pb1p1pp1/1p1pp3/3P3p/2P1P3/P1N5/1P3PPP/R2QKBNR b KQkq - 0 9
+
+JSON:

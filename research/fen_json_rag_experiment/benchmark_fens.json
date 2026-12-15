@@ -1,0 +1,82 @@
+[
+  {
+    "id": "FEN_001",
+    "fen": "rnb3k1/ppppq1bp/4p1p1/4n3/4NP2/4Q3/PPP1B2P/2KR3R b - f3 0 16"
+  },
+  {
+    "id": "FEN_002",
+    "fen": "rnbqkbnr/ppp1pppp/8/3p4/2P5/6P1/PP1PPP1P/RNBQKBNR b KQkq c3 0 2"
+  },
+  {
+    "id": "FEN_003",
+    "fen": "1nbqkbnr/r2ppppp/p7/1ppB4/3PP3/8/PPP2PPP/RNBQK1NR b KQk d3 0 5"
+  },
+  {
+    "id": "FEN_004",
+    "fen": "8/2R4p/6pk/p7/3p4/3P4/PP3KPP/8 w - a6 0 31"
+  },
+  {
+    "id": "FEN_005",
+    "fen": "8/8/1pk5/5P2/8/6K1/8/8 w - - 1 46"
+  },
+  {
+    "id": "FEN_006",
+    "fen": "8/6pp/8/8/P2pk1P1/1K5P/8/8 w - - 1 45"
+  },
+  {
+    "id": "FEN_007",
+    "fen": "8/p7/1p4p1/5k1p/1PPK1n2/P4P2/7P/8 b - - 1 37"
+  },
+  {
+    "id": "FEN_008",
+    "fen": "6k1/5ppp/8/8/3B4/2P1P2P/2B1K1P1/q7 b - - 5 44"
+  },
+  {
+    "id": "FEN_009",
+    "fen": "6k1/p4ppp/8/8/2p5/PbN2PP1/1P1r1K1P/4R3 w - - 2 31"
+  },
+  {
+    "id": "FEN_010",
+    "fen": "1r6/8/1P3pk1/4p1p1/1R2PnN1/5P2/3N1K2/8 b - - 2 41"
+  },
+  {
+    "id": "FEN_011",
+    "fen": "2r2q2/npk5/5n1p/1Pp5/P1Np2Q1/6N1/5PPP/R4RK1 b - - 2 30"
+  },
+  {
+    "id": "FEN_012",
+    "fen": "4R1k1/pp3rpp/1q6/2Q2pP1/3P1P2/P2P3P/8/2R3K1 b - - 0 33"
+  },
+  {
+    "id": "FEN_013",
+    "fen": "rn2kb2/pp2pp1p/6p1/3p2P1/5qb1/1P2PN2/PB1P1K1P/RN1Q1B1R b q - 0 11"
+  },
+  {
+    "id": "FEN_014",
+    "fen": "r1bq1rn1/1pp2pbk/p5pp/3Q4/8/2N1PN2/PP1B1PPP/2R2RK1 b - - 0 16"
+  },
+  {
+    "id": "FEN_015",
+    "fen": "5rk1/ppQ1qp1p/6pP/1P1pNnP1/P2n1PR1/8/8/2R1K3 b - - 5 36"
+  },
+  {
+    "id": "FEN_016",
+    "fen": "r3k2r/pp2ppbp/2n3p1/3n4/8/2P2N2/PP3PPP/RNB2RK1 w kq - 0 12"
+  },
+  {
+    "id": "FEN_017",
+    "fen": "r1bqkb1r/ppp1pppp/8/3Pn3/8/PPNnP2P/3P1PP1/R1BQKBNR w KQkq - 1 8"
+  },
+  {
+    "id": "FEN_018",
+    "fen": "rnbqk2r/pp1p1p1p/2p1p3/3nP1bQ/2BP4/8/PPP2PPP/RNB1K2R w KQkq - 0 8"
+  },
+  {
+    "id": "FEN_019",
+    "fen": "rn1q1rk1/5pb1/1p1p4/pPpPp2p/N1B1Pnb1/P3R1QN/2PB1PpK/R7 b - - 3 22"
+  },
+  {
+    "id": "FEN_020",
+    "fen": "r1bqk2r/pp3ppp/2n5/3pPn2/1b1B4/2N2N2/PP3PPP/R2QKB1R w KQkq - 0 10"
+  }
+]

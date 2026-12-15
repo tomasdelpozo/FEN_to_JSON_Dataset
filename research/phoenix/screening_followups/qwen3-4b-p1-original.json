@@ -1,0 +1,9 @@
+{
+  "model": "Qwen3 4B",
+  "position_id": "validation:9955",
+  "mode": "original",
+  "finish_reason": "cancelled_by_user",
+  "last_logged_token_count": 27648,
+  "terminal_event_utc": "2026-12-11T13:31:52.723904+00:00",
+  "note": "The user stopped this generation. No final response or metrics."
+}

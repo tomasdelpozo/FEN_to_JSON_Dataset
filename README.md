@@ -1,6 +1,6 @@
 # Reproducible FEN-to-JSON Chess Dataset
 
-An MSc thesis dataset project for Budapest University of Technology and Economics (BME). The dataset contains **100,000 unique, six-field FEN strings and deterministic JSON targets**, derived from legal replay of real Lichess rated standard games. The project implements acquisition, extraction, sampling, conversion, provenance tracking, testing, independent validation and descriptive statistics. It does not train or evaluate AI models.
+An MSc Thesis 1 project for Budapest University of Technology and Economics (BME). The dataset contains **100,000 unique, six-field FEN strings and deterministic JSON targets**, derived from legal replay of real Lichess rated standard games. The dataset pipeline and reports are described below. The [research archive](research/README.md) contains experiment code, raw responses, metrics and commands to reproduce the analysis without running inference.
 
 ## Research motivation
 

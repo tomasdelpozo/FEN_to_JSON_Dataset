@@ -1,0 +1,11 @@
+{
+  "state": "STOPPED_BY_USER",
+  "updated_utc": "2026-11-20T11:27:56.056366+00:00",
+  "counts": {
+    "completed": 22,
+    "pending": 137,
+    "reserved": 1
+  },
+  "budget_used": 23,
+  "note": "Reserved request interrupted; outcome unknown; do not retry automatically."
+}

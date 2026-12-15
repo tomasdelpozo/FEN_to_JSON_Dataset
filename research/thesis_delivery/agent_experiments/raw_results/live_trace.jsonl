@@ -1,0 +1,2 @@
+{"event": "start", "live": true, "archive": "baseline.json", "budget": {"positions": 5, "retries": 2, "calls": 15, "wall_seconds": 900}}
+{"event": "end", "new_generation_reservations": 0, "seconds": 818.4689819421619}

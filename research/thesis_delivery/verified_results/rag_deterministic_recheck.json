@@ -1,0 +1,955 @@
+{
+  "checks": {
+    "train_rows": 80000,
+    "ground_truth_fens": 5,
+    "training_examples": 130,
+    "top25_retrieval_verified": true,
+    "prompts_verified": 45,
+    "independent_metric_disagreements": [],
+    "online_reference_objects": 80,
+    "online_scoring_disagreements": []
+  },
+  "groups": {
+    "('Qwen2.5 1.5B', 'pilot_rag_5')": [
+      {
+        "id": "PILOT_001",
+        "strict_json": false,
+        "strict_exact": false,
+        "relaxed_schema": true,
+        "relaxed_exact": false,
+        "extracted": true,
+        "invalid_board_entries": 0,
+        "board_entries": 34,
+        "seconds": 33.03586913831532,
+        "tokens": 329,
+        "limit": false,
+        "field_errors": [
+          "board",
+          "turn",
+          "castling",
+          "en_passant",
+          "halfmove_clock",
+          "fullmove_number"
+        ]
+      },
+      {
+        "id": "PILOT_002",
+        "strict_json": false,
+        "strict_exact": false,
+        "relaxed_schema": true,
+        "relaxed_exact": false,
+        "extracted": true,
+        "invalid_board_entries": 0,
+        "board_entries": 2,
+        "seconds": 3.7879300843924284,
+        "tokens": 72,
+        "limit": false,
+        "field_errors": [
+          "board",
+          "turn",
+          "castling",
+          "en_passant",
+          "halfmove_clock",
+          "fullmove_number"
+        ]
+      },
+      {
+        "id": "PILOT_003",
+        "strict_json": false,
+        "strict_exact": false,
+        "relaxed_schema": true,
+        "relaxed_exact": false,
+        "extracted": true,
+        "invalid_board_entries": 0,
+        "board_entries": 58,
+        "seconds": 41.64872372709215,
+        "tokens": 519,
+        "limit": false,
+        "field_errors": [
+          "board",
+          "turn",
+          "castling",
+          "en_passant",
+          "halfmove_clock",
+          "fullmove_number"
+        ]
+      },
+      {
+        "id": "PILOT_004",
+        "strict_json": false,
+        "strict_exact": false,
+        "relaxed_schema": false,
+        "relaxed_exact": false,
+        "extracted": false,
+        "invalid_board_entries": 0,
+        "board_entries": null,
+        "seconds": 53.200573820620775,
+        "tokens": 575,
+        "limit": false,
+        "field_errors": [
+          "board",
+          "turn",
+          "castling",
+          "en_passant",
+          "halfmove_clock",
+          "fullmove_number"
+        ]
+      },
+      {
+        "id": "PILOT_005",
+        "strict_json": false,
+        "strict_exact": false,
+        "relaxed_schema": true,
+        "relaxed_exact": false,
+        "extracted": true,
+        "invalid_board_entries": 0,
+        "board_entries": 30,
+        "seconds": 28.561644665896893,
+        "tokens": 298,
+        "limit": false,
+        "field_errors": [
+          "board",
+          "turn",
+          "castling",
+          "en_passant",
+          "halfmove_clock",
+          "fullmove_number"
+        ]
+      }
+    ],
+    "('Qwen2.5 1.5B', 'pilot_rag_10')": [
+      {
+        "id": "PILOT_001",
+        "strict_json": false,
+        "strict_exact": false,
+        "relaxed_schema": true,
+        "relaxed_exact": false,
+        "extracted": true,
+        "invalid_board_entries": 0,
+        "board_entries": 34,
+        "seconds": 54.27223058976233,
+        "tokens": 329,
+        "limit": false,
+        "field_errors": [
+          "board",
+          "turn",
+          "castling",
+          "en_passant",
+          "halfmove_clock",
+          "fullmove_number"
+        ]
+      },
+      {
+        "id": "PILOT_002",
+        "strict_json": false,
+        "strict_exact": false,
+        "relaxed_schema": true,
+        "relaxed_exact": false,
+        "extracted": true,
+        "invalid_board_entries": 0,
+        "board_entries": 8,
+        "seconds": 9.09331981278956,
+        "tokens": 120,
+        "limit": false,
+        "field_errors": [
+          "board",
+          "turn",
+          "castling",
+          "en_passant",
+          "halfmove_clock",
+          "fullmove_number"
+        ]
+      },
+      {
+        "id": "PILOT_003",
+        "strict_json": false,
+        "strict_exact": false,
+        "relaxed_schema": true,
+        "relaxed_exact": false,
+        "extracted": true,
+        "invalid_board_entries": 0,
+        "board_entries": 64,
+        "seconds": 68.44404486939311,
+        "tokens": 567,
+        "limit": false,
+        "field_errors": [
+          "board",
+          "turn",
+          "castling",
+          "en_passant",
+          "halfmove_clock",
+          "fullmove_number"
+        ]
+      },
+      {
+        "id": "PILOT_004",
+        "strict_json": false,
+        "strict_exact": false,
+        "relaxed_schema": false,
+        "relaxed_exact": false,
+        "extracted": false,
+        "invalid_board_entries": 0,
+        "board_entries": null,
+        "seconds": 86.16971705295146,
+        "tokens": 583,
+        "limit": false,
+        "field_errors": [
+          "board",
+          "turn",
+          "castling",
+          "en_passant",
+          "halfmove_clock",
+          "fullmove_number"
+        ]
+      },
+      {
+        "id": "PILOT_005",
+        "strict_json": false,
+        "strict_exact": false,
+        "relaxed_schema": true,
+        "relaxed_exact": false,
+        "extracted": true,
+        "invalid_board_entries": 0,
+        "board_entries": 28,
+        "seconds": 46.1314738932997,
+        "tokens": 282,
+        "limit": false,
+        "field_errors": [
+          "board",
+          "turn",
+          "castling",
+          "en_passant",
+          "halfmove_clock",
+          "fullmove_number"
+        ]
+      }
+    ],
+    "('Qwen2.5 1.5B', 'pilot_rag_15')": [
+      {
+        "id": "PILOT_001",
+        "strict_json": false,
+        "strict_exact": false,
+        "relaxed_schema": true,
+        "relaxed_exact": false,
+        "extracted": true,
+        "invalid_board_entries": 0,
+        "board_entries": 30,
+        "seconds": 70.22949267178774,
+        "tokens": 297,
+        "limit": false,
+        "field_errors": [
+          "board",
+          "turn",
+          "castling",
+          "en_passant",
+          "halfmove_clock",
+          "fullmove_number"
+        ]
+      },
+      {
+        "id": "PILOT_002",
+        "strict_json": false,
+        "strict_exact": false,
+        "relaxed_schema": true,
+        "relaxed_exact": false,
+        "extracted": true,
+        "invalid_board_entries": 0,
+        "board_entries": 3,
+        "seconds": 8.381934789940715,
+        "tokens": 80,
+        "limit": false,
+        "field_errors": [
+          "board",
+          "turn",
+          "castling",
+          "en_passant",
+          "halfmove_clock",
+          "fullmove_number"
+        ]
+      },
+      {
+        "id": "PILOT_003",
+        "strict_json": false,
+        "strict_exact": false,
+        "relaxed_schema": true,
+        "relaxed_exact": false,
+        "extracted": true,
+        "invalid_board_entries": 0,
+        "board_entries": 64,
+        "seconds": 91.62150564044714,
+        "tokens": 567,
+        "limit": false,
+        "field_errors": [
+          "board",
+          "turn",
+          "castling",
+          "en_passant",
+          "halfmove_clock",
+          "fullmove_number"
+        ]
+      },
+      {
+        "id": "PILOT_004",
+        "strict_json": false,
+        "strict_exact": false,
+        "relaxed_schema": false,
+        "relaxed_exact": false,
+        "extracted": false,
+        "invalid_board_entries": 0,
+        "board_entries": null,
+        "seconds": 119.05762467160821,
+        "tokens": 591,
+        "limit": false,
+        "field_errors": [
+          "board",
+          "turn",
+          "castling",
+          "en_passant",
+          "halfmove_clock",
+          "fullmove_number"
+        ]
+      },
+      {
+        "id": "PILOT_005",
+        "strict_json": false,
+        "strict_exact": false,
+        "relaxed_schema": true,
+        "relaxed_exact": false,
+        "extracted": true,
+        "invalid_board_entries": 0,
+        "board_entries": 30,
+        "seconds": 69.38652945682406,
+        "tokens": 298,
+        "limit": false,
+        "field_errors": [
+          "board",
+          "turn",
+          "castling",
+          "en_passant",
+          "halfmove_clock",
+          "fullmove_number"
+        ]
+      }
+    ],
+    "('Qwen2.5 1.5B', 'pilot_rag_20')": [
+      {
+        "id": "PILOT_001",
+        "strict_json": false,
+        "strict_exact": false,
+        "relaxed_schema": true,
+        "relaxed_exact": false,
+        "extracted": true,
+        "invalid_board_entries": 0,
+        "board_entries": 30,
+        "seconds": 91.67708878219128,
+        "tokens": 297,
+        "limit": false,
+        "field_errors": [
+          "board",
+          "turn",
+          "castling",
+          "en_passant",
+          "halfmove_clock",
+          "fullmove_number"
+        ]
+      },
+      {
+        "id": "PILOT_002",
+        "strict_json": false,
+        "strict_exact": false,
+        "relaxed_schema": true,
+        "relaxed_exact": false,
+        "extracted": true,
+        "invalid_board_entries": 0,
+        "board_entries": 3,
+        "seconds": 10.462319396436214,
+        "tokens": 80,
+        "limit": false,
+        "field_errors": [
+          "board",
+          "turn",
+          "castling",
+          "en_passant",
+          "halfmove_clock",
+          "fullmove_number"
+        ]
+      },
+      {
+        "id": "PILOT_003",
+        "strict_json": false,
+        "strict_exact": false,
+        "relaxed_schema": true,
+        "relaxed_exact": false,
+        "extracted": true,
+        "invalid_board_entries": 0,
+        "board_entries": 64,
+        "seconds": 114.25868204794824,
+        "tokens": 567,
+        "limit": false,
+        "field_errors": [
+          "board",
+          "turn",
+          "castling",
+          "en_passant",
+          "halfmove_clock",
+          "fullmove_number"
+        ]
+      },
+      {
+        "id": "PILOT_004",
+        "strict_json": false,
+        "strict_exact": false,
+        "relaxed_schema": true,
+        "relaxed_exact": false,
+        "extracted": true,
+        "invalid_board_entries": 0,
+        "board_entries": 64,
+        "seconds": 144.75132588483393,
+        "tokens": 567,
+        "limit": false,
+        "field_errors": [
+          "board",
+          "turn",
+          "castling",
+          "en_passant",
+          "halfmove_clock",
+          "fullmove_number"
+        ]
+      },
+      {
+        "id": "PILOT_005",
+        "strict_json": false,
+        "strict_exact": false,
+        "relaxed_schema": true,
+        "relaxed_exact": false,
+        "extracted": true,
+        "invalid_board_entries": 0,
+        "board_entries": 30,
+        "seconds": 91.66418525762856,
+        "tokens": 298,
+        "limit": false,
+        "field_errors": [
+          "board",
+          "turn",
+          "castling",
+          "en_passant",
+          "halfmove_clock",
+          "fullmove_number"
+        ]
+      }
+    ],
+    "('Qwen2.5 1.5B', 'pilot_rag_25')": [
+      {
+        "id": "PILOT_001",
+        "strict_json": false,
+        "strict_exact": false,
+        "relaxed_schema": true,
+        "relaxed_exact": false,
+        "extracted": true,
+        "invalid_board_entries": 0,
+        "board_entries": 32,
+        "seconds": 119.22857216000557,
+        "tokens": 313,
+        "limit": false,
+        "field_errors": [
+          "board",
+          "turn",
+          "castling",
+          "en_passant",
+          "halfmove_clock",
+          "fullmove_number"
+        ]
+      },
+      {
+        "id": "PILOT_002",
+        "strict_json": false,
+        "strict_exact": false,
+        "relaxed_schema": true,
+        "relaxed_exact": false,
+        "extracted": true,
+        "invalid_board_entries": 0,
+        "board_entries": 8,
+        "seconds": 18.374351419508457,
+        "tokens": 120,
+        "limit": false,
+        "field_errors": [
+          "board",
+          "turn",
+          "castling",
+          "en_passant",
+          "halfmove_clock",
+          "fullmove_number"
+        ]
+      },
+      {
+        "id": "PILOT_003",
+        "strict_json": false,
+        "strict_exact": false,
+        "relaxed_schema": false,
+        "relaxed_exact": false,
+        "extracted": false,
+        "invalid_board_entries": 0,
+        "board_entries": null,
+        "seconds": 152.7392218131572,
+        "tokens": 631,
+        "limit": false,
+        "field_errors": [
+          "board",
+          "turn",
+          "castling",
+          "en_passant",
+          "halfmove_clock",
+          "fullmove_number"
+        ]
+      },
+      {
+        "id": "PILOT_004",
+        "strict_json": false,
+        "strict_exact": false,
+        "relaxed_schema": true,
+        "relaxed_exact": false,
+        "extracted": true,
+        "invalid_board_entries": 0,
+        "board_entries": 64,
+        "seconds": 179.10816998779774,
+        "tokens": 567,
+        "limit": false,
+        "field_errors": [
+          "board",
+          "turn",
+          "castling",
+          "en_passant",
+          "halfmove_clock",
+          "fullmove_number"
+        ]
+      },
+      {
+        "id": "PILOT_005",
+        "strict_json": false,
+        "strict_exact": false,
+        "relaxed_schema": true,
+        "relaxed_exact": false,
+        "extracted": true,
+        "invalid_board_entries": 0,
+        "board_entries": 30,
+        "seconds": 113.86096641607583,
+        "tokens": 298,
+        "limit": false,
+        "field_errors": [
+          "board",
+          "turn",
+          "castling",
+          "en_passant",
+          "halfmove_clock",
+          "fullmove_number"
+        ]
+      }
+    ],
+    "('Qwen2.5 1.5B', 'sin_rag')": [
+      {
+        "id": "PILOT_001",
+        "strict_json": false,
+        "strict_exact": false,
+        "relaxed_schema": false,
+        "relaxed_exact": false,
+        "extracted": true,
+        "invalid_board_entries": 0,
+        "board_entries": null,
+        "seconds": 5.4628573432564735,
+        "tokens": 110,
+        "limit": false,
+        "field_errors": [
+          "board",
+          "turn",
+          "castling",
+          "en_passant",
+          "halfmove_clock",
+          "fullmove_number"
+        ]
+      },
+      {
+        "id": "PILOT_002",
+        "strict_json": false,
+        "strict_exact": false,
+        "relaxed_schema": false,
+        "relaxed_exact": false,
+        "extracted": true,
+        "invalid_board_entries": 0,
+        "board_entries": 56,
+        "seconds": 22.703031362965703,
+        "tokens": 521,
+        "limit": false,
+        "field_errors": [
+          "board",
+          "turn",
+          "castling",
+          "en_passant",
+          "halfmove_clock",
+          "fullmove_number"
+        ]
+      },
+      {
+        "id": "PILOT_003",
+        "strict_json": false,
+        "strict_exact": false,
+        "relaxed_schema": false,
+        "relaxed_exact": false,
+        "extracted": true,
+        "invalid_board_entries": 0,
+        "board_entries": 40,
+        "seconds": 17.275059020146728,
+        "tokens": 405,
+        "limit": false,
+        "field_errors": [
+          "board",
+          "turn",
+          "castling",
+          "en_passant",
+          "halfmove_clock",
+          "fullmove_number"
+        ]
+      },
+      {
+        "id": "PILOT_004",
+        "strict_json": false,
+        "strict_exact": false,
+        "relaxed_schema": false,
+        "relaxed_exact": false,
+        "extracted": true,
+        "invalid_board_entries": 0,
+        "board_entries": 64,
+        "seconds": 27.21384695917368,
+        "tokens": 601,
+        "limit": false,
+        "field_errors": [
+          "board",
+          "turn",
+          "castling",
+          "en_passant",
+          "halfmove_clock",
+          "fullmove_number"
+        ]
+      },
+      {
+        "id": "PILOT_005",
+        "strict_json": false,
+        "strict_exact": false,
+        "relaxed_schema": false,
+        "relaxed_exact": false,
+        "extracted": true,
+        "invalid_board_entries": 0,
+        "board_entries": null,
+        "seconds": 4.7307297475636005,
+        "tokens": 106,
+        "limit": false,
+        "field_errors": [
+          "board",
+          "turn",
+          "castling",
+          "en_passant",
+          "halfmove_clock",
+          "fullmove_number"
+        ]
+      }
+    ],
+    "('Qwen2.5 1.5B', 'fijos_5')": [
+      {
+        "id": "PILOT_001",
+        "strict_json": false,
+        "strict_exact": false,
+        "relaxed_schema": true,
+        "relaxed_exact": false,
+        "extracted": true,
+        "invalid_board_entries": 0,
+        "board_entries": 64,
+        "seconds": 48.43183559924364,
+        "tokens": 567,
+        "limit": false,
+        "field_errors": [
+          "board",
+          "turn",
+          "castling",
+          "en_passant",
+          "halfmove_clock",
+          "fullmove_number"
+        ]
+      },
+      {
+        "id": "PILOT_002",
+        "strict_json": false,
+        "strict_exact": false,
+        "relaxed_schema": true,
+        "relaxed_exact": false,
+        "extracted": true,
+        "invalid_board_entries": 0,
+        "board_entries": 64,
+        "seconds": 47.86635451577604,
+        "tokens": 567,
+        "limit": false,
+        "field_errors": [
+          "board",
+          "turn",
+          "castling",
+          "en_passant",
+          "halfmove_clock",
+          "fullmove_number"
+        ]
+      },
+      {
+        "id": "PILOT_003",
+        "strict_json": false,
+        "strict_exact": false,
+        "relaxed_schema": false,
+        "relaxed_exact": false,
+        "extracted": false,
+        "invalid_board_entries": 0,
+        "board_entries": null,
+        "seconds": 247.01920677907765,
+        "tokens": 2048,
+        "limit": true,
+        "field_errors": [
+          "board",
+          "turn",
+          "castling",
+          "en_passant",
+          "halfmove_clock",
+          "fullmove_number"
+        ]
+      },
+      {
+        "id": "PILOT_004",
+        "strict_json": false,
+        "strict_exact": false,
+        "relaxed_schema": false,
+        "relaxed_exact": false,
+        "extracted": false,
+        "invalid_board_entries": 0,
+        "board_entries": null,
+        "seconds": 248.5815152786672,
+        "tokens": 2048,
+        "limit": true,
+        "field_errors": [
+          "board",
+          "turn",
+          "castling",
+          "en_passant",
+          "halfmove_clock",
+          "fullmove_number"
+        ]
+      },
+      {
+        "id": "PILOT_005",
+        "strict_json": false,
+        "strict_exact": false,
+        "relaxed_schema": true,
+        "relaxed_exact": false,
+        "extracted": true,
+        "invalid_board_entries": 0,
+        "board_entries": 64,
+        "seconds": 48.462896993383765,
+        "tokens": 566,
+        "limit": false,
+        "field_errors": [
+          "board",
+          "turn",
+          "castling",
+          "en_passant",
+          "halfmove_clock",
+          "fullmove_number"
+        ]
+      }
+    ],
+    "('Qwen2.5 3B', 'qwen3b_sin')": [
+      {
+        "id": "PILOT_001",
+        "strict_json": false,
+        "strict_exact": false,
+        "relaxed_schema": false,
+        "relaxed_exact": false,
+        "extracted": true,
+        "invalid_board_entries": 0,
+        "board_entries": null,
+        "seconds": 7.338155085220933,
+        "tokens": 104,
+        "limit": false,
+        "field_errors": [
+          "board",
+          "turn",
+          "castling",
+          "en_passant",
+          "halfmove_clock",
+          "fullmove_number"
+        ]
+      },
+      {
+        "id": "PILOT_002",
+        "strict_json": false,
+        "strict_exact": false,
+        "relaxed_schema": false,
+        "relaxed_exact": false,
+        "extracted": true,
+        "invalid_board_entries": 0,
+        "board_entries": null,
+        "seconds": 5.479077244177461,
+        "tokens": 86,
+        "limit": false,
+        "field_errors": [
+          "board",
+          "turn",
+          "castling",
+          "en_passant",
+          "halfmove_clock",
+          "fullmove_number"
+        ]
+      },
+      {
+        "id": "PILOT_003",
+        "strict_json": false,
+        "strict_exact": false,
+        "relaxed_schema": false,
+        "relaxed_exact": false,
+        "extracted": true,
+        "invalid_board_entries": 0,
+        "board_entries": null,
+        "seconds": 6.037956157699227,
+        "tokens": 94,
+        "limit": false,
+        "field_errors": [
+          "board",
+          "turn",
+          "castling",
+          "en_passant",
+          "halfmove_clock",
+          "fullmove_number"
+        ]
+      },
+      {
+        "id": "PILOT_004",
+        "strict_json": false,
+        "strict_exact": false,
+        "relaxed_schema": false,
+        "relaxed_exact": false,
+        "extracted": true,
+        "invalid_board_entries": 0,
+        "board_entries": null,
+        "seconds": 6.237559210509062,
+        "tokens": 98,
+        "limit": false,
+        "field_errors": [
+          "board",
+          "turn",
+          "castling",
+          "en_passant",
+          "halfmove_clock",
+          "fullmove_number"
+        ]
+      },
+      {
+        "id": "PILOT_005",
+        "strict_json": false,
+        "strict_exact": false,
+        "relaxed_schema": false,
+        "relaxed_exact": false,
+        "extracted": true,
+        "invalid_board_entries": 0,
+        "board_entries": null,
+        "seconds": 6.052410084754229,
+        "tokens": 95,
+        "limit": false,
+        "field_errors": [
+          "board",
+          "turn",
+          "castling",
+          "en_passant",
+          "halfmove_clock",
+          "fullmove_number"
+        ]
+      }
+    ],
+    "('Nemotron 3.5 Bolt E4B', 'nemotron_sin')": [
+      {
+        "id": "PILOT_001",
+        "strict_json": false,
+        "strict_exact": false,
+        "relaxed_schema": false,
+        "relaxed_exact": false,
+        "extracted": false,
+        "invalid_board_entries": 0,
+        "board_entries": null,
+        "seconds": 33.25523125194013,
+        "tokens": 2048,
+        "limit": true,
+        "field_errors": [
+          "board",
+          "turn",
+          "castling",
+          "en_passant",
+          "halfmove_clock",
+          "fullmove_number"
+        ]
+      },
+      {
+        "id": "PILOT_002",
+        "strict_json": true,
+        "strict_exact": true,
+        "relaxed_schema": true,
+        "relaxed_exact": true,
+        "extracted": false,
+        "invalid_board_entries": 0,
+        "board_entries": 4,
+        "seconds": 16.643103007227182,
+        "tokens": 991,
+        "limit": false,
+        "field_errors": []
+      },
+      {
+        "id": "PILOT_003",
+        "strict_json": true,
+        "strict_exact": false,
+        "relaxed_schema": true,
+        "relaxed_exact": false,
+        "extracted": false,
+        "invalid_board_entries": 0,
+        "board_entries": 20,
+        "seconds": 31.047890424728394,
+        "tokens": 1829,
+        "limit": false,
+        "field_errors": [
+          "board"
+        ]
+      },
+      {
+        "id": "PILOT_004",
+        "strict_json": true,
+        "strict_exact": false,
+        "relaxed_schema": true,
+        "relaxed_exact": false,
+        "extracted": false,
+        "invalid_board_entries": 0,
+        "board_entries": 26,
+        "seconds": 34.62669710442424,
+        "tokens": 2028,
+        "limit": false,
+        "field_errors": [
+          "board"
+        ]
+      },
+      {
+        "id": "PILOT_005",
+        "strict_json": true,
+        "strict_exact": false,
+        "relaxed_schema": true,
+        "relaxed_exact": false,
+        "extracted": false,
+        "invalid_board_entries": 0,
+        "board_entries": 33,
+        "seconds": 27.20652953721583,
+        "tokens": 1587,
+        "limit": false,
+        "field_errors": [
+          "board"
+        ]
+      }
+    ]
+  }
+}

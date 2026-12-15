@@ -1,0 +1,11 @@
+id,arm,attempt,configured_tokens,generated_tokens,prompt_tokens,preflight_prompt_tokens,finish,cutoff_phase,reasoning_chars,answer_chars,roundtrip_seconds,json_valid,schema_valid,validator_pass,board_match,exact_match,piece_precision,piece_recall,piece_f1,square_accuracy,piece_square_errors
+PILOT_001,original_second_retry,2,2048,2048,558,,length,incomplete_visible_json,3780,366,33.69858708791435,False,False,False,False,False,,,,,
+PILOT_001,same_prompt_replay,0,4096,2115,558,558,stop,,3647,559,34.40991345979273,True,True,False,False,False,0.7241379310344828,0.7777777777777778,0.75,0.8125,12
+PILOT_001,matched_high_budget_baseline,0,4096,2154,184,184,stop,,3970,559,35.2112888302654,True,True,False,False,False,0.6896551724137931,0.7407407407407407,0.7142857142857143,0.765625,15
+PILOT_001,correction,1,4096,4096,557,557,length,incomplete_visible_json,6994,969,68.68680173531175,False,False,False,False,False,,,,,
+PILOT_001,correction,2,4096,3801,839,839,stop,,7130,1204,64.86740626767278,False,False,False,False,False,,,,,
+PILOT_005,original_second_retry,2,2048,2048,568,,length,incomplete_visible_json,4520,457,32.59894520230591,False,False,False,False,False,,,,,
+PILOT_005,same_prompt_replay,0,4096,2228,568,568,stop,,3908,1050,36.57864737510681,True,False,False,False,False,,,,,40
+PILOT_005,matched_high_budget_baseline,0,4096,1587,175,175,stop,,2462,619,26.083438334986567,True,True,False,False,False,0.696969696969697,0.7931034482758621,0.7419354838709677,0.765625,15
+PILOT_005,correction,1,4096,1594,591,591,stop,,2890,604,26.793676832690835,True,True,False,False,False,0.71875,0.7931034482758621,0.7540983606557377,0.78125,14
+PILOT_005,correction,2,4096,2133,568,568,stop,,4520,619,36.131893342360854,True,True,False,False,False,0.7272727272727273,0.8275862068965517,0.7741935483870968,0.796875,13

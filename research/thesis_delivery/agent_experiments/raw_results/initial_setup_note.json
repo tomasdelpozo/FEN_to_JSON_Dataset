@@ -1,0 +1,12 @@
+{
+  "source": "Initial Phoenix process terminal output and read-only hardware inspection",
+  "trace": "live_trace.jsonl",
+  "process_exit_code": 1,
+  "trace_copy_exit_code": 0,
+  "phase": "model and backend verification",
+  "error": "subprocess.TimeoutExpired while executing llama-server --version with a 10 s subprocess timeout",
+  "generation_reservations": 0,
+  "execution_seconds": 818.4689819421619,
+  "storage_observation": "The shared md127 HDD RAID5 array reported an active consistency check while the process was reading the cached GGUF. The experiment did not modify the array or its settings.",
+  "continuation": "User lifted previous time limits. Removed the version-probe timeout, retained exact version and weight checks, preserved the initial closed trace and continued with the same archived candidates."
+}
